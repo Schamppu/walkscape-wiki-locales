@@ -1278,6 +1278,7 @@
             "location": "Location",
             "locations": "Locations",
             "lootItems": "Loot Items",
+            "mainSkill": "Main Skill",
             "materials": "Materials<br>Used",
             "materialsType": "Material<br>Types",
             "maxChanceLevel": "Max Chance<br>Level",
