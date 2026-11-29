@@ -689,7 +689,6 @@
             "noWeeklyJobs": "No jobs are listed for this board in this rotation.",
             "noCurrentJobs": "No jobs have been collected for the current rotation.",
             "noArchivedWeeks": "No weekly rotations have been collected yet.",
-            "rareEggVariant": "Rare egg",
             "fineItemsTheme": "Fine items",
             "unconfirmedFaction": "Unconfirmed",
             "guaranteed": "Guaranteed",
@@ -898,8 +897,6 @@
                 "xpGain": "Requires an additional {additionalExperience} experience to advance to level {targetLevel}. ({totalExperience} total experience required)"
             },
             "infobox": {
-                "normal": "Normal",
-                "rare": "Rare",
                 "static": "Static:",
                 "variation": "Variation {variationNumber}"
             },

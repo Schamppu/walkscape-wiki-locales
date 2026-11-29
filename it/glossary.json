@@ -473,8 +473,6 @@
                 "xpGain": "Richiede {additionalExperience} esperienza aggiuntiva per avanzare al livello {targetLevel}. ({totalExperience} esperienza totale richiesta)"
             },
             "infobox": {
-                "normal": "Normale",
-                "rare": "Raro",
                 "static": "Statico:"
             },
             "intro": {

@@ -59,8 +59,6 @@
                 "xpGain": "Потребуется дополнительно {additionalExperience} опыта, чтобы достичь уровня {targetLevel}. (всего потребуется {totalExperience} опыта)"
             },
             "infobox": {
-                "normal": "Обычный",
-                "rare": "Редкий",
                 "static": "Статичный:"
             },
             "intro": {

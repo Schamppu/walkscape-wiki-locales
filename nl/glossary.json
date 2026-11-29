@@ -304,8 +304,6 @@
                 "xpGain": "Vereist nog eens {additionalExperience} om te vorderen naar niveau {targetLevel}. (Totaal {totalExperience} ervaring vereist)"
             },
             "infobox": {
-                "normal": "Normaal",
-                "rare": "Zeldzaam",
                 "static": "Statisch:"
             },
             "intro": {
