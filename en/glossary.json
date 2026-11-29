@@ -661,7 +661,6 @@
         },
         "jobBoards": {
             "title": "Job Boards",
-            "betaNotice": "{{Page Announcement|These pages describe possible jobs and rewards using the currently observed generation rules.<br>Check the job card before preparing a hand-in.<br>-bonez565}}",
             "intro": "'''{boardName}''' is a {jobBoardLink} at {location} in {region}. The tables below describe the range of requests and rewards this board may offer.",
             "jobBoardLinkText": "job board",
             "collectionIntro": "Job boards offer a shared set of jobs each week. Access to a job depends on your reputation level with its required faction. Each board page lists possible requests and rewards; multi-faction boards identify the access faction for each request.",
