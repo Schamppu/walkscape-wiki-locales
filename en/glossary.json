@@ -917,6 +917,7 @@
         },
         "recipes": {
             "collection": {
+                "categories": "Recipe Categories",
                 "intro": "'''Recipes''' transform [[Special:MyLanguage/Materials|materials]] into refined materials, [[Special:MyLanguage/Consumables|consumables]], equipment, and other items. Recipes may require access to a [[Special:MyLanguage/Services|service]] in addition to their material inputs. Each level above a recipe's skill requirement grants +1 [[Special:MyLanguage/Quality Outcome|Crafting Outcome]] toward [[Special:MyLanguage/Crafted Items|crafted items]], with no cap."
             },
             "craftingFlow": {
@@ -931,6 +932,8 @@
                 "craftingFlow": "Crafting Flow"
             },
             "infobox": {
+                "category": "Category:",
+                "categories": "Categories:",
                 "defaultUnlock": "Unlocked By Default:",
                 "requiredLevel": "Required Level:"
             },
