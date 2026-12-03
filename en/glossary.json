@@ -558,6 +558,7 @@
             },
             "sources": {
                 "abilityRollNote": "<sup>†</sup>Note: Abilities can roll for loot multiple times.",
+                "blueprintUnlockNote": "This is a locked recipe. It requires using the {blueprintName} to unlock.",
                 "factionRepeatingReward": "Every {reputationPoints} Faction Reputation",
                 "factionRewardRequirement": "{reputationPoints} {factionName} Faction Reputation",
                 "mailboxSourceString": "This item is delivered via mail from the {mailboxLink}.",
