@@ -170,6 +170,7 @@
                 "finite": "'''Finite activities''' — [[Special:MyLanguage/Recipes|recipes]] and [[Special:MyLanguage/Travelling|travelling]] generally have a limited number of possible actions. For recipes, you select an amount up to the maximum allowed by your available materials, and the game estimates the required steps. Travelling continues until you reach the destination.",
                 "inputHeading": "Input Activities",
                 "intro": "There are many '''activities''' to perform throughout the world of [[Special:MyLanguage/Arenum|Arenum]].",
+                "mostPopularHeading": "Most Popular Activities",
                 "movement": "'''[[Special:MyLanguage/Movement Activities|Movement activities]]''' — These move you to another location after one completed action. They include ordinary activities such as {ventureActivityLink}, as well as anti-softlock escape options such as {emergencyActivityLink} for locations you cannot otherwise leave with your current equipment.",
                 "nearInfinite": "'''Repeatable activities''' — Many gathering activities complete an action after a set number of steps and continue until you choose something else. For example, {activityLink} keeps producing pine logs while it can continue. Activities remain fully efficient until the inventory soft cap is reached, and can optionally stop when you become [[Special:MyLanguage/Overencumbered|overencumbered]].",
                 "noSecondaryActivities": "No activities give bonus {skillName} experience.",
@@ -837,6 +838,7 @@
                     "swamp": "The Swamp",
                     "urban": "Urban Areas"
                 },
+                "highestPopulation": "Highest Population",
                 "intro": "Locations in [[Special:MyLanguage/Arenum|Arenum]], grouped by region and area type."
             },
             "conditions": {
@@ -1311,6 +1313,8 @@
             "petRare": "Rare Pet Name",
             "petType": "Pet",
             "pets": "Pets",
+            "population": "Population",
+            "populationUnavailable": "Population data is unavailable.",
             "price": "Price",
             "primaryRecipeOutput": "Primary Recipe Output",
             "quality": "Quality",
