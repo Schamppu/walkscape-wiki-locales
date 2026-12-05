@@ -838,7 +838,7 @@
                     "swamp": "The Swamp",
                     "urban": "Urban Areas"
                 },
-                "highestPopulation": "Highest Population",
+                "highestPopulation": "Highest Population Locations",
                 "intro": "Locations in [[Special:MyLanguage/Arenum|Arenum]], grouped by region and area type."
             },
             "conditions": {
