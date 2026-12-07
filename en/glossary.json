@@ -690,6 +690,16 @@
             "noWeeklyJobs": "No jobs are listed for this board in this rotation.",
             "noCurrentJobs": "No jobs have been collected for the current rotation.",
             "noArchivedWeeks": "No weekly rotations have been collected yet.",
+            "stats": {
+                "heading": "Board activity",
+                "accepted": "Accepted",
+                "completed": "Completed",
+                "handIns": "Hand-ins",
+                "snapshotTime": "Counts as of {timestamp} (UTC)",
+                "unavailable": "Job statistics are unavailable.",
+                "stale": "Showing saved counts from {timestamp} (UTC).",
+                "scopeNote": "Accepted and Completed count characters for each listed job. Board activity includes older jobs handed in during this week. The Characters column counts each character once per board."
+            },
             "fineItemsTheme": "Fine items",
             "unconfirmedFaction": "Unconfirmed",
             "guaranteed": "Guaranteed",
