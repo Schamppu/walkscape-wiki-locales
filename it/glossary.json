@@ -9,7 +9,103 @@
         "cosmetics": {
             "acquisition": {
                 "defaultUnlock": "Sempre disponibile."
+            },
+            "appearanceHeading": "Aspetto del personaggio",
+            "appearanceIntro": "Volti, nasi, acconciature, pitture per il viso, espressioni e colori si possono cambiare presso un {barberLink}. Le voci qui sotto indicano eventuali altri modi per sbloccarli.",
+            "backgroundName": "Stendardo di {regionName}",
+            "backgroundsHeading": "Sfondi",
+            "backgroundsIntro": "Questi stendardi regionali sono gli sfondi di base dell'immagine del profilo. L'opzione di sfondo dinamico cambia lo sfondo in base al luogo in cui si trova il tuo personaggio.",
+            "chooseVariant": "Scegli una variante di {cosmeticName}",
+            "default": "Predefinito",
+            "historicalSource": "Disponibile in passato; non più ottenibile.",
+            "intro": "I cosmetici cambiano l'aspetto del tuo personaggio senza modificarne le abilità o le statistiche dell'equipaggiamento.",
+            "mailboxSource": "Regalo nella casella di posta: {messageLink}",
+            "next": "Variante successiva",
+            "notes": "Note",
+            "previous": "Variante precedente",
+            "showAll": "Mostra tutte le varianti di {cosmeticName}",
+            "showSelected": "Mostra la variante selezionata di {cosmeticName}",
+            "unknownSource": "Non esiste alcuna fonte.",
+            "variant": "Variante {variationNumber}",
+            "wearablesHeading": "Indossabili",
+            "wearablesIntro": "I cosmetici indossabili comprendono completi, copricapi e accessori per viso, schiena e occhi. Si ottengono da {shopsLink}, ricompense e altre fonti, e si applicano con un {wardrobeLink}."
+        },
+        "developers": {
+            "infobox": {
+                "role": "Ruolo"
+            },
+            "roles": {
+                "crushy": "Non è uno sviluppatore",
+                "maxchill": "Non è un artista",
+                "myzozoz": "Non è uno sviluppatore",
+                "schamppu": "Non è un CEO",
+                "weasel": "Non è un designer"
             }
+        },
+        "gearSets": {
+            "attributesHeading": "Attributi degli oggetti",
+            "generalHeading": "Set generici",
+            "intro": "I set di equipaggiamento raggruppano equipaggiamenti collegati tra loro. I set ufficiali sono definiti dalle parole chiave del gioco; quelli non ufficiali sono raccolte curate dalla wiki.",
+            "intros": {
+                "achievement": "{gearSetName} è {gearSetType} di equipaggiamento che si ottiene accumulando abbastanza [[Special:MyLanguage/Achievement Points|punti obiettivo]].",
+                "chest": "{gearSetName} è {gearSetType} di equipaggiamento che si ottiene da {chestLink}.",
+                "crafted": "{gearSetName} è {gearSetType} di equipaggiamento che si crea con {skillLink}.",
+                "divingSources": "{gearSetName} è {gearSetType} di equipaggiamento che si ottiene da {helmetShopLink}, {torsoShopLink} e {chestLink}.",
+                "faction": "{gearSetName} è {gearSetType} di equipaggiamento che si ottiene guadagnando reputazione con {factionLink}.",
+                "sold": "{gearSetName} è {gearSetType} di equipaggiamento venduto da {sellerLink} presso {buildingLink}."
+            },
+            "keywordPage": "la pagina della parola chiave",
+            "loadout": {
+                "copied": "Configurazione copiata",
+                "copy": "Copia la configurazione per il gioco",
+                "copyFailed": "Seleziona e copia il codice della configurazione qui sotto.",
+                "empty": "{slotName} vuoto",
+                "normalQuality": "In questa configurazione gli oggetti creati sono di qualità Normale.",
+                "title": "Configurazione {loadoutNumber}"
+            },
+            "names": {
+                "aerofibril": "Set di aerofibra",
+                "apprentice": "Set dell'apprendista",
+                "bogwood": "Set di legno di palude",
+                "conservationist": "Set dell'Ambientalista",
+                "elderhide": "Set di pelle antica",
+                "frostTouched": "Set ricoperto di brina",
+                "grassknot": "Set di noderba",
+                "herberts": "Set di Herbert",
+                "journeyman": "Set del viaggiatore",
+                "lindenLeaf": "Set in foglia di tiglio",
+                "merfolkDance": "Set del ballo delle sirene",
+                "rootweave": "Set con trama a radice",
+                "royalTroubadour": "Set da menestrello reale",
+                "rustyTool": "Set di strumenti arrugginiti",
+                "shadowquill": "Set con penne d'ombra",
+                "spectral": "Set spettrale",
+                "spikescale": "Set con scaglie appuntite",
+                "tatty": "Set logoro"
+            },
+            "officialHeading": "Set di equipaggiamento ufficiali",
+            "officialSetType": "un set ufficiale",
+            "overviewLink": "Consulta [[Special:MyLanguage/Gear Sets|Set di equipaggiamento]] per i set ufficiali e le raccolte di equipaggiamento curate dalla wiki.",
+            "primaryItemsIntro": "Questi sono gli oggetti principali di questo set. Per vedere tutti gli oggetti, visita {keywordPageLink}.",
+            "regionalHeading": "Set regionali",
+            "tailoredHeading": "Set di sartoria",
+            "title": "Set di equipaggiamento",
+            "unofficialHeading": "Set di equipaggiamento non ufficiali",
+            "unofficialIntro": "Queste raccolte curate dalla wiki raggruppano gli equipaggiamenti per tema, regione o progressione nella creazione.",
+            "unofficialSetType": "un set non ufficiale"
+        },
+        "gems": {
+            "attributeSourcesHeading": "Altre fonti",
+            "baseChances": "Le tabelle mostrano le possibilità di base per ogni tiro sulla tabella del bottino, prima dei bonus di [[Special:MyLanguage/Find Gems (Mechanics)|Ritrovamento di gemme]]. I valori si riferiscono ai materiali normali.",
+            "intro": "Le '''gemme''' sono [[Special:MyLanguage/Materials|materiali]] che si trovano come rilasci speciali in molte attività di [[Special:MyLanguage/Mining|Estrazione]] e si usano in [[Special:MyLanguage/Trinketry|Oreficeria]]. Le [[Special:MyLanguage/Rough gem (Keyword)|gemme grezze]] possono essere lavorate in [[Special:MyLanguage/Cut gem (Keyword)|gemme tagliate]] e poi trasformate in [[Special:MyLanguage/Ring (Items Slot)|anelli]]. Le gemme si possono trovare anche come [[Special:MyLanguage/Fine Items|materiali pregiati]], che ne aumentano il valore.",
+            "pouchHeading": "Tabella del sacchetto per gemme",
+            "pouchIntro": "Questa tabella contiene le gemme che si possono ottenere da {gemPouchLink} e da altre fonti.",
+            "regionHeading": "Tabella delle gemme di {regionName}",
+            "regionalIntro": "Questa tabella riporta le gemme grezze che si possono trovare con le attività in {regionLink}.",
+            "title": "Gemme"
+        },
+        "titles": {
+            "secretTitleNote": "Questo è un \"titolo segreto\", nascosto finché non viene sbloccato."
         }
     },
     "families": {
@@ -25,6 +121,32 @@
                 "terminateNote": "L'esperienza assegnata da questa abilità dipende dal valore di impegno degli oggetti modificati dall'attributo.",
                 "terminateNoteXp": "Consulta la pagina {keywordLink} per maggiori dettagli. Questo attributo ha un modificatore {experienceModifier}.",
                 "thatsAWrapNote": "Questa abilità effettua {rollCount} tiri sulla [[Special:MyLanguage/That's A Wrap (Ability)#dropTablesSection|tabella dei tessuti]]."
+            },
+            "collection": {
+                "activities": {
+                    "activity": "Attività di movimento",
+                    "heading": "Abilità delle attività",
+                    "intro": "Ogni voce mostra l'attività che conferisce l'abilità e il suo effetto."
+                },
+                "intro": "Le abilità sono funzioni speciali conferite da oggetti, attività e animali domestici, che producono effetti quando vengono attivate. Tempi di ricarica e cariche sono condivisi per ciascuna abilità: più fonti della stessa abilità danno accesso a un'unica istanza.",
+                "items": {
+                    "consumable": "Oggetti consumabili",
+                    "heading": "Abilità degli oggetti",
+                    "intro": "Ogni voce mostra l'oggetto di origine, l'effetto, i requisiti di attivazione, il tempo di ricarica, le cariche accumulabili ed eventuali note. Si ottiene una carica per ogni tempo di ricarica completato."
+                },
+                "pets": {
+                    "active": "Abilità attive",
+                    "heading": "Abilità degli animali domestici",
+                    "intro": "Ogni voce mostra l'animale domestico di origine, l'effetto, i requisiti di attivazione, il tempo di ricarica, le cariche accumulabili ed eventuali note. Si ottiene una carica per ogni tempo di ricarica completato.",
+                    "passive": "Abilità passive"
+                },
+                "seoDescription": "Abilità conferite da oggetti, attività e animali domestici di WalkScape, con effetti, requisiti, tempi di ricarica e cariche.",
+                "types": "* '''Abilità degli oggetti'''\n** {activeIcon} '''Attive''' — Attivate manualmente dal giocatore.\n** {passiveIcon} '''Passive''' — Sempre attive, aiutano nei viaggi o conferiscono bonus.\n** {consumableIcon} '''Consumabili''' — Attivate usando un oggetto consumabile.\n* '''Abilità delle attività'''\n** {activityIcon} '''Attività''' — Attività di movimento che ti teletrasportano dopo aver completato un'azione.\n** {emergencyIcon} '''Emergenza''' — Attività di emergenza che ti riportano al sicuro quando non hai gli oggetti necessari per viaggiare normalmente.\n* '''Abilità degli animali domestici'''\n** {activeIcon} '''Attive''' — Attivate manualmente dal giocatore.\n** {passiveIcon} '''Passive''' — Sempre attive, aiutano nei viaggi o conferiscono bonus.",
+                "typesHeading": "Tipi di abilità"
+            },
+            "page": {
+                "intro": "{abilityName} è un'abilità di tipo {abilityType}.",
+                "rolls": "Questa abilità effettua {rollCount} tiri sulle seguenti tabelle dei rilasci."
             }
         },
         "achievements": {
@@ -237,6 +359,95 @@
                 "untradableItems": {
                     "intro": "Tutti gli oggetti che non possono essere scambiati.",
                     "title": "Oggetti non scambiabili"
+                },
+                "activityEquipment": {
+                    "craftedNote": "Gli oggetti creati ottenuti dalle attività sono sempre di qualità Normale.",
+                    "intro": "Tutti gli equipaggiamenti e gli strumenti che si possono ottenere dalle [[Special:MyLanguage/Activities|attività]].",
+                    "title": "Equipaggiamento delle attività"
+                },
+                "blueprints": {
+                    "intro": "I '''progetti''' sono {itemsLink} che, quando vengono usati, sbloccano permanentemente una o più {recipesLink}. La tabella qui sotto elenca le ricette sbloccate da ogni progetto e le sue fonti conosciute.",
+                    "title": "Progetti"
+                },
+                "craftedItems": {
+                    "imageCaption": "Una schermata di creazione di uno strumento, con le possibilità di ogni qualità nella sezione Ricompense.",
+                    "intro": "Gli '''oggetti creati''' sono [[Special:MyLanguage/Items|oggetti]] come strumenti, armi, scudi e altro [[Special:MyLanguage/Equipment|equipaggiamento]] realizzati dal giocatore con le [[Special:MyLanguage/Skills#artisanSkillsSection|abilità di manifattura]].",
+                    "qualityDescription": "Ogni qualità comprende gli attributi di base e i bonus di tutte le qualità precedenti. Gli attributi sono prestabiliti: ogni [[Special:MyLanguage/Iron pickaxe|Piccone di ferro]] della stessa qualità ha gli stessi attributi.\n\nLe possibilità di creare oggetti di qualità superiore aumentano con il livello dell'abilità, l'[[Special:MyLanguage/Equipment|equipaggiamento]], i potenziamenti e i [[Special:MyLanguage/Fine Material|materiali pregiati]].",
+                    "qualityIntro": "Come gli [[Special:MyLanguage/Loot Items|oggetti da bottino]], gli oggetti creati esistono in sei qualità, dalla peggiore alla migliore:",
+                    "tiersHeading": "Livelli di creazione",
+                    "tiersIntro": "La qualità di creazione e il livello del materiale interagiscono e producono un'utilità che si sovrappone, descritta dal Gear Score Index (GSI). Questo grafico di floursifter confronta qualità e GSI tra i vari livelli di creazione, usando picconi e accette.",
+                    "title": "Oggetti creati"
+                },
+                "equipment": {
+                    "craftedGear": "Equipaggiamento creato",
+                    "craftedTools": "Strumenti creati",
+                    "gearIntro": "Per '''equipaggiamento''' si intendono gli oggetti indossati negli [[Special:MyLanguage/Inventory#Gear|slot equipaggiamento]] del personaggio, nella scheda Equipaggiamento dell'inventario.",
+                    "imageCaption": "Le schermate dell'equipaggiamento e degli strumenti.",
+                    "intro": "L'equipaggiamento comprende tutti gli oggetti che il tuo personaggio può equipaggiare per ottenere [[Special:MyLanguage/Attributes|bonus]] e [[Special:MyLanguage/Abilities|abilità]]. L''''equipaggiamento''' si indossa nei dodici slot equipaggiamento, gli '''strumenti''' nei sei slot strumenti.",
+                    "lootGear": "Equipaggiamento da bottino",
+                    "lootTools": "Strumenti da bottino",
+                    "otherTables": "Altre tabelle",
+                    "otherTablesIntro": "Per l'equipaggiamento suddiviso per fonte o requisito, consulta le seguenti raccolte:",
+                    "propertyTables": "Tabelle delle proprietà degli oggetti",
+                    "supporterDesignedCosmetics": "Cosmetici ideati dai sostenitori",
+                    "supporterDesignedItems": "Oggetti ideati dai sostenitori",
+                    "supporterItems": "Oggetti dei sostenitori",
+                    "supporterItemsIntro": "Questi sono gli oggetti suggeriti dai sostenitori di livello \"Capo del Culto\" e i cosmetici ideati dai sostenitori di livello \"Seguace del Culto\".",
+                    "toolsIntro": "Gli '''strumenti''' sono oggetti equipaggiati negli [[Special:MyLanguage/Inventory#Tools|slot strumenti]] del personaggio, nella scheda Equipaggiamento dell'inventario."
+                },
+                "factionRequirementEquipment": {
+                    "intro": "Tutti gli equipaggiamenti e gli strumenti che hanno requisiti di reputazione di [[Special:MyLanguage/Factions|fazione]].",
+                    "title": "Equipaggiamento con requisiti di fazione"
+                },
+                "fineItemsIntro": "Questi sono tutti i [[Special:MyLanguage/Materials|materiali]] e i [[Special:MyLanguage/Consumables|consumabili]] pregiati presenti al momento nel gioco.",
+                "fineMaterial": {
+                    "title": "Materiali pregiati"
+                },
+                "inventoryLabel": "inventario",
+                "itemSlot": {
+                    "intro": "Questi sono tutti gli oggetti che si possono usare nello slot {slotName}.",
+                    "title": "Oggetti per lo slot {slotName}",
+                    "toolName": "Strumento"
+                },
+                "lootItems": {
+                    "imageCaption": "La tabella del bottino dei forzieri, con il colore e la rarità corrispondenti.",
+                    "intro": "Gli '''oggetti da bottino''' sono [[Special:MyLanguage/Items|oggetti]], soprattutto [[Special:MyLanguage/Equipment|equipaggiamento]], che si possono comprare nei [[Special:MyLanguage/Shops|negozi]] oppure ottenere dai [[Special:MyLanguage/Chests|forzieri]] e da altri oggetti apribili.",
+                    "qualityDescription": "A differenza degli [[Special:MyLanguage/Crafted Items|oggetti creati]], gli oggetti da bottino hanno rarità e attributi fissi. Per esempio, la [[Special:MyLanguage/Shovel axe|Pala-ascia]] è sempre Leggendaria. In genere la rarità indica la potenza di un oggetto, non il numero dei suoi attributi: un oggetto Etereo può avere come unico bonus un'abilità di teletrasporto.",
+                    "qualityIntro": "Come gli [[Special:MyLanguage/Crafted Items|oggetti creati]], esistono in sei rarità, dalla peggiore alla migliore:"
+                },
+                "loreIntro": "Gli '''oggetti della storia''' sono [[Special:MyLanguage/Items|oggetti]] speciali che non occupano spazio nell'{inventoryLink}. Una volta trovati, compaiono in icona del personaggio > {achievementsLink} > Oggetti speciali > Oggetti della storia. I loro effetti si applicano in modo permanente al tuo personaggio. Gli oggetti della storia non si possono vendere e non si impilano, quindi ottenerne un'altra copia non dà alcun vantaggio. Tutti gli oggetti della storia attuali vengono recapitati con messaggi nella {mailboxLink}.",
+                "loreTitle": "Oggetti della storia",
+                "qualityColors": {
+                    "blue": "Blu",
+                    "gold": "Oro",
+                    "green": "Verde",
+                    "grey": "Grigio",
+                    "purple": "Viola",
+                    "red": "Rosso"
+                },
+                "qualityTable": {
+                    "color": "Colore nel gioco",
+                    "quality": "Qualità di creazione",
+                    "rarity": "Rarità del bottino",
+                    "smallTag": "Etichetta<br>piccola",
+                    "tag": "Etichetta"
+                },
+                "shopEquipment": {
+                    "intro": "Tutti gli equipaggiamenti e gli strumenti che si possono comprare nei [[Special:MyLanguage/Shops|negozi]].",
+                    "title": "Equipaggiamento dei negozi"
+                },
+                "skillUse": {
+                    "consumableBuff": "Si applica come potenziamento di un consumabile.",
+                    "empty": "Al momento nessun oggetto fornisce attributi con questo requisito.",
+                    "intro": "Tutti gli oggetti seguenti hanno un [[Special:MyLanguage/Attributes|attributo]] con il requisito ''{skillRequirementText}'', ordinati per tipo di attributo e di oggetto.",
+                    "materialInput": "Si applica quando viene usato come materiale in ingresso.",
+                    "title": "Oggetti con attributi di {skillName}"
+                },
+                "tagCollectionIntro": "Questi sono tutti i {itemTypeLink} {tagName} presenti al momento nel gioco.",
+                "tagCollectionTitle": "Oggetti {tagName}",
+                "upgradedEquipment": {
+                    "intro": "Tutti gli equipaggiamenti e gli strumenti che si possono [[Special:MyLanguage/Recipes|creare]] a partire da altri equipaggiamenti e strumenti.",
+                    "title": "Equipaggiamento migliorato"
                 }
             },
             "containers": {
@@ -293,19 +504,22 @@
                 "slot": "Slot:",
                 "tradable": "Scambiabile:",
                 "type": "Tipo:",
-                "value": "Valore:"
+                "value": "Valore:",
+                "difficulty": "Difficoltà:",
+                "values": "Valori:"
             },
             "intro": {
                 "itemTypes": {
-                    "collectible": "Il {itemName} [[Special:MyLanguage/Items | elemento]] è un [[Special:MyLanguage/Collectibles | Collezionabili]].",
-                    "consumable": "L'articolo {itemName} [[Special:MyLanguage/Items | oggetto]] è un [[Special:MyLanguage/Consumables | consumabili]].",
-                    "container": "Il {itemName} [[Special:MyLanguage/Items | oggetto]] è un [[Special:MyLanguage/Chests | forziere]].",
-                    "crafted": "L'oggetto {itemName} [[Special:MyLanguage/Items | oggetto]] è un [[Special:MyLanguage/Crafted Items | oggetto creato]].",
-                    "currency": "L'elemento {itemName} [[Special:MyLanguage/Items | oggetto]] è una [[Special:MyLanguage/Currencies | valuta]].",
-                    "loot": "Il {itemName} [[Special:MyLanguage/Items | oggetto]] è uno [[Special:MyLanguage/Loot Items | oggetto bottino]].",
+                    "collectible": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è un [[Special:MyLanguage/Collectibles | collezionabile]].",
+                    "consumable": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è un [[Special:MyLanguage/Consumables | consumabile]].",
+                    "container": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è un [[Special:MyLanguage/Chests | forziere]].",
+                    "crafted": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è un [[Special:MyLanguage/Crafted Items | oggetto creato]].",
+                    "currency": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è una [[Special:MyLanguage/Currencies | valuta]].",
+                    "loot": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è un [[Special:MyLanguage/Loot Items | oggetto da bottino]].",
                     "loreItem": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è un [[Special:MyLanguage/Lore_Items | oggetto della storia]].",
-                    "material": "Il {itemName} [[Special:MyLanguage/Items | oggetto]] è un [[Special:MyLanguage/Materials | materiale]].",
-                    "petEgg": "Il {itemName} [[Special:MyLanguage/Items | oggetto]] è un [[Special:MyLanguage/Pet_Eggs | uovo animale domestico]]."
+                    "material": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è un [[Special:MyLanguage/Materials | materiale]].",
+                    "petEgg": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è un [[Special:MyLanguage/Pet_Eggs | uovo di animale domestico]].",
+                    "blueprint": "L'[[Special:MyLanguage/Items | oggetto]] {itemName} è un [[Special:MyLanguage/Blueprints | progetto]] che sblocca permanentemente una ricetta quando viene ottenuto e usato."
                 }
             },
             "requirements": {
@@ -344,7 +558,7 @@
                 "activityInputUses": {
                     "fineBenefit": "Questa attività offre ulteriori vantaggi grazie all'utilizzo di [[Special:MyLanguage/Fine_Material#Activity_Inputs|materiale pregiato]] come materia prima.",
                     "noAttributeBonus": "Questa attività '''non trae alcun vantaggio''' dagli attributi dei materiali.",
-                    "noFineBenefit": "Questa attività non trae ‘'alcun vantaggio aggiuntivo’' dall'utilizzo di [[Special:MyLanguage/Fine_Material#Activity_Inputs|materie prime pregiate]].",
+                    "noFineBenefit": "Questa attività '''non trae alcun vantaggio aggiuntivo''' dall'utilizzo di [[Special:MyLanguage/Fine_Material#Activity_Inputs|materiali pregiati]] in ingresso.",
                     "requireFine": "Questa attività richiede di usare [[Special:MyLanguage/Fine_Material|materiali pregiati]] in ingresso."
                 },
                 "defaultCollectible": "Questo oggetto garantisce 1 [[Special:MyLanguage/Achievement Points|punto risultato]] quando viene trovato.",
@@ -356,11 +570,12 @@
                     "abilityCharging": "{itemName} viene usato per caricare le seguenti [[Special:MyLanguage/Abilities | abilità]]:",
                     "achievementUse": "{itemName} è necessario per i seguenti [[Special:MyLanguage/Achievements|obiettivi]]:",
                     "activityInputUse": "{itemName} può essere utilizzato come input per le seguenti [[Special:MyLanguage/Activities | attività]]:",
-                    "jobBoardUse": "{itemName} può essere richiesto dai seguenti [[Special:MyLanguage/Job Boards|incarichi]]:",
+                    "jobBoardUse": "{itemName} può essere consegnato per gli incarichi delle seguenti [[Special:MyLanguage/Job Boards|bacheche degli incarichi]]:",
                     "recipeUse": "{itemName} è un ingrediente delle seguenti [[Special:MyLanguage/Recipes|ricette]]:",
                     "requirementUse": "{itemName} è un requisito nei seguenti casi particolari:",
                     "specialCurrencyUse": "{itemName} può essere utilizzato come valuta nei seguenti [[Special:MyLanguage/Shops|negozi]]:",
-                    "specialShopPaymentUse": "{itemName} può essere venduto nei seguenti [[Special:MyLanguage/Shops|negozi]] per ottenere una valuta speciale:"
+                    "specialShopPaymentUse": "{itemName} può essere venduto nei seguenti [[Special:MyLanguage/Shops|negozi]] per ottenere una valuta speciale:",
+                    "blueprintRecipeUnlock": "{itemName} sblocca le seguenti [[Special:MyLanguage/Recipes|ricette]]:"
                 },
                 "requirementUses": {
                     "plurals": {
@@ -386,19 +601,22 @@
                     "petEggUse": "Fai schiudere un animale domestico",
                     "recipeUse": "Ingrediente della ricetta",
                     "specialCurrencyUse": "Valuta",
-                    "specialShopPaymentUse": "Vendita speciale"
+                    "specialShopPaymentUse": "Vendita speciale",
+                    "blueprintRecipeUnlock": "Ricette sbloccate"
                 },
                 "singulars": {
                     "abilityCharging": "{itemName} viene usato per caricare la seguente [[Special:MyLanguage/Abilities | abilità]]:",
                     "achievementUse": "{itemName} è necessario per il seguente [[Special:MyLanguage/Achievements | obiettivo]]:",
                     "activityInputUse": "{itemName} è utilizzato come input obbligatorio per la seguente [[Special:MyLanguage/Activities | attività]]:",
-                    "jobBoardUse": "{itemName} può essere richiesto dal seguente [[Special:MyLanguage/Job Boards | incarico]]:",
+                    "jobBoardUse": "{itemName} può essere consegnato per gli incarichi della seguente [[Special:MyLanguage/Job Boards|bacheca degli incarichi]]:",
                     "petEggUse": "{itemName} è un uovo di animale domestico che può essere riscattato e poi fatto schiudere in un animale domestico {petName}.",
                     "recipeUse": "{itemName} è un ingrediente della seguente [[Special:MyLanguage/Recipes | ricetta]]:",
                     "requirementUse": "{itemName} è un requisito nel seguente caso speciale:",
                     "specialCurrencyUse": "{itemName} può essere utilizzato come valuta nel seguente [[Special:MyLanguage/Shops | negozio]]:",
-                    "specialShopPaymentUse": "{itemName} può essere venduto nel seguente [[Special:MyLanguage/Shops | negozio]] per ottenere una valuta speciale:"
-                }
+                    "specialShopPaymentUse": "{itemName} può essere venduto nel seguente [[Special:MyLanguage/Shops | negozio]] per ottenere una valuta speciale:",
+                    "blueprintRecipeUnlock": "{itemName} sblocca la seguente [[Special:MyLanguage/Recipes | ricetta]]:"
+                },
+                "defaultBlueprint": "Al momento non si conosce nessuna ricetta sbloccata da questo progetto."
             },
             "variations": {
                 "base": "Questo oggetto può essere ottenuto nelle seguenti varianti.",
@@ -461,6 +679,14 @@
                 "defaultUnlock": "Questo luogo è visibile e sbloccato per tutti i personaggi fin dall'inizio.",
                 "mainPlural": "Questo luogo è visibile solo se sono soddisfatti i seguenti requisiti.",
                 "mainSingular": "Questo luogo è visibile solo se è soddisfatto il seguente requisito."
+            },
+            "collection": {
+                "groups": {
+                    "other": "Altre zone",
+                    "swamp": "La palude",
+                    "urban": "Zone urbane"
+                },
+                "intro": "I luoghi di [[Special:MyLanguage/Arenum|Arenum]], raggruppati per regione e tipo di zona."
             }
         },
         "pets": {
@@ -473,7 +699,8 @@
                 "xpGain": "Richiede {additionalExperience} esperienza aggiuntiva per avanzare al livello {targetLevel}. ({totalExperience} esperienza totale richiesta)"
             },
             "infobox": {
-                "static": "Statico:"
+                "static": "Statico:",
+                "variation": "Variante {variationNumber}"
             },
             "intro": {
                 "normal": "{petName} è un [[Special:MyLanguage/Pets | animale domestico]]. Si schiude da un {eggLinks}.",
@@ -489,6 +716,12 @@
             "rare": "Animale domestico raro",
             "requirement": {
                 "noXpReq": "Questo animale domestico non ha requisiti particolari per acquisire esperienza."
+            },
+            "collection": {
+                "experience": "Gli animali domestici guadagnano esperienza per schiudersi o salire di livello quando sono selezionati come animale o uovo attivo e si completa un'azione di un'attività che soddisfa i loro requisiti. Le uova non hanno requisiti. Gli animali domestici guadagnano 1 punto esperienza per ogni passo speso nell'attività, compresi i passi usati dalla banca dei passi. Per esempio, completare un'azione che richiede 50 passi dà 50 punti esperienza all'animale. Doppia azione, ricompense doppie e attributi dell'esperienza non influiscono sull'esperienza guadagnata dagli animali domestici.",
+                "intro": "Gli animali domestici sono compagni che puoi chiamare perché ti accompagnino e ti aiutino nei tuoi viaggi ad Arenum. Si schiudono dalle [[Special:MyLanguage/Pet Eggs|uova di animali domestici]], che si trovano svolgendo alcune attività o si comprano nei negozi.",
+                "petEggName": "Nome dell'uovo di animale domestico",
+                "xpRequirement": "Esperienza richiesta"
             }
         },
         "recipes": {
@@ -507,14 +740,19 @@
                 "craftingFlow": "Flusso di creazione"
             },
             "infobox": {
-                "requiredLevel": "Livello richiesto:"
+                "requiredLevel": "Livello richiesto:",
+                "defaultUnlock": "Sbloccata dall'inizio:"
             },
             "intro": {
                 "main": "{recipeName} è una [[Special:MyLanguage/Recipes | ricetta]] di {skillLink}."
             },
             "output": "Risultato della ricetta",
             "primaryOutputs": "Risultati primari della ricetta",
-            "secondaryOutputs": "Risultati secondari della ricetta"
+            "secondaryOutputs": "Risultati secondari della ricetta",
+            "visibility": {
+                "blueprintUnlock": "Questa ricetta si sblocca usando il {blueprintLink}.",
+                "defaultUnlock": "Questa ricetta è sbloccata dall'inizio ed è sempre disponibile, se gli altri requisiti sono soddisfatti."
+            }
         },
         "rewardProgress": {
             "achievementIntro": "I '''punti obiettivo''' si ottengono completando {achievementsLink} e trovando {collectiblesLink}. Gli obiettivi di difficoltà diverse assegnano quantità diverse di punti obiettivo, e ogni collezionabile assegna un punto obiettivo.",
@@ -575,7 +813,23 @@
                     "short": "O"
                 }
             },
-            "regionBorder": "Questo percorso passa da {originRegionLink} a {destinationRegionLink}."
+            "regionBorder": "Questo percorso passa da {originRegionLink} a {destinationRegionLink}.",
+            "overview": {
+                "chestIntro": "Ogni percorso è composto da dieci azioni di viaggio, ognuna con una possibilità indipendente di trovare un {chestLink}. La colonna '''Possibilità base di forziere (per azione)''' mostra la possibilità per una singola azione; '''Possibilità base di forziere (per percorso)''' mostra la possibilità di trovare almeno un forziere nell'insieme delle dieci azioni. Queste possibilità di base dipendono dai passi di base e non sono influenzate dall'efficienza di viaggio né dalla riduzione dei passi. Non includono i bonus di [[Special:MyLanguage/Chest Finding (Mechanics)|Ritrovamento di forzieri]].",
+                "intro": "I percorsi collegano due [[Special:MyLanguage/Locations|luoghi]] sulla [https://map.walkscape.app/ mappa del gioco]. Le tabelle qui sotto mostrano le distanze di base non modificate. La distanza effettiva del viaggio dipende dal tuo livello di [[Special:MyLanguage/Agility|Agilità]] e dai bonus dell'equipaggiamento al [[Special:MyLanguage/Travelling (Mechanics)|viaggio]]. Le distanze di base sono uguali in entrambe le direzioni, ma i requisiti dei percorsi possono essere diversi.",
+                "perAction": "Possibilità base di forziere<br><small>(per azione)</small>",
+                "perRoute": "Possibilità base di forziere<br><small>(per percorso)</small>",
+                "regionHeading": "Percorsi di {regionName}",
+                "regionNames": {
+                    "empireOfWallisia": "Wallisia",
+                    "gdte": "GDTE",
+                    "grandDuchyOfTrellinErdwise": "GDTE",
+                    "jarvonia": "Jarvonia",
+                    "syrenthia": "Syrenthia",
+                    "wallisia": "Wallisia",
+                    "wrentmark": "Wrentmark"
+                }
+            }
         },
         "services": {
             "barber": {
@@ -638,7 +892,9 @@
             "noBuy": "Al momento questo negozio non ha nulla in vendita.",
             "noSell": "In questo negozio non si può vendere nulla.",
             "restrictedSell": "In questo negozio si possono vendere solo alcuni oggetti.",
-            "specialSell": "Oltre a tutti gli oggetti normali, a questo negozio si possono vendere questi oggetti."
+            "specialSell": "Oltre a tutti gli oggetti normali, a questo negozio si possono vendere questi oggetti.",
+            "allSellExceptCurrency": "In questo negozio si possono vendere in cambio di monete tutti gli oggetti normali, tranne {itemLink} (tutte le varianti).",
+            "specialSellExceptCurrency": "Oltre a tutti gli oggetti normali, a questo negozio si possono vendere questi oggetti, tranne {itemLink} (tutte le varianti), che non si può vendere in cambio di monete."
         },
         "skills": {
             "activities": {
@@ -689,6 +945,201 @@
                 "introduction": "Il '''viaggio''' è uno dei modi principali per ottenere [[Special:MyLanguage/Skill Experience|esperienza]] di Agilità mentre ti sposti tra i luoghi. L'esperienza ottenuta cambia con l'aumentare del livello dell'[[Special:MyLanguage/Skills|abilità]]. Il numero base di passi dipende dalla distanza tra i luoghi; consulta [[Special:MyLanguage/Routes|Percorsi]] per i collegamenti disponibili. Ogni viaggio è diviso in 10 nodi d'azione, che devi completare per arrivare a destinazione.",
                 "mechanicsLink": "Consulta [[Special:MyLanguage/Travelling (Mechanics)|Viaggio (meccaniche)]] per maggiori informazioni sul calcolo di esperienza, forzieri ed efficienza."
             }
+        },
+        "attributes": {
+            "countsAsKeywordTitle": "Vale come parola chiave",
+            "descriptions": {
+                "bonusExperience": "Modifica l'esperienza ottenuta al completamento di un'azione.",
+                "chestFind": "Modifica la possibilità di trovare [[Special:MyLanguage/Chests|forzieri]] al completamento di un'azione.",
+                "doubleAction": "Al completamento, modifica la possibilità che un'azione dia due volte le ricompense complete (esperienza e tiri sulla tabella del bottino). Se si attiva durante un [[Special:MyLanguage/Travelling|viaggio]], salti due nodi invece di uno!",
+                "doubleRewards": "Al completamento, modifica la possibilità che un'azione ti dia due tiri del bottino invece di uno.",
+                "findBirdNests": "Modifica la possibilità di trovare [[Special:MyLanguage/Bird Nests|nidi d'uccello]] al completamento di un'azione.",
+                "findCollectibles": "Modifica la possibilità di trovare [[Special:MyLanguage/Collectibles|collezionabili]] al completamento di un'azione.",
+                "findGems": "Modifica la possibilità di trovare [[Special:MyLanguage/Gems#regionalGemTablesSection|gemme]] al completamento di un'azione.",
+                "fineMaterialFind": "Modifica la possibilità di trovare [[Special:MyLanguage/Fine Material|materiali pregiati]] al completamento di un'azione.",
+                "inventorySpace": "Aggiunge spazi massimi dell'[[Special:MyLanguage/Inventory|inventario]] finché l'oggetto che li fornisce è equipaggiato.",
+                "noMaterialsConsumed": "Aggiunge una possibilità di non consumare i [[Special:MyLanguage/Materials|materiali]] richiesti da un'[[Special:MyLanguage/Activities|attività]] che li usa.",
+                "qualityOutcome": "Modifica le probabilità di ottenere [[Special:MyLanguage/Crafted Items|oggetti creati]] di qualità superiore.",
+                "rollSpecialTable": "Aggiunge una possibilità di effettuare un tiro su una tabella del bottino speciale dopo ogni azione.",
+                "stepsRequired": "Toglie il numero di passi indicato dall'[[Special:MyLanguage/Activities|attività]] che stai svolgendo: ottimo se hai raggiunto il limite di efficienza lavorativa!",
+                "workEfficiency": "Modifica il valore del lavoro prodotto dai tuoi passi. Un'efficienza lavorativa positiva riduce i passi richiesti per completare un'azione, mentre un'efficienza lavorativa negativa li aumenta."
+            },
+            "disambiguation": {
+                "intro": "{attributeName} è un [[Special:MyLanguage/Attributes|attributo]] di WalkScape.",
+                "itemsLink": "Tutti gli oggetti con questo attributo",
+                "lookingFor": "Forse stai cercando:",
+                "mechanicsLink": "Come il gioco usa l'attributo nei calcoli."
+            },
+            "intro": "Gli attributi influenzano il modo in cui svolgi le azioni e le ricompense che ricevi in WalkScape. Qui sotto trovi gli attributi che puoi incontrare, con i link alle loro meccaniche e agli oggetti che li forniscono.",
+            "itemsIntro": "Tutti gli oggetti seguenti hanno un [[Special:MyLanguage/Attributes|attributo]] {attributeName}.",
+            "itemsLink": "Oggetti con questo attributo",
+            "mechanicsLink": "Pagina delle meccaniche",
+            "seoDescription": "Gli attributi di WalkScape influenzano ricompense delle azioni, efficienza lavorativa, passi richiesti e altro. Sfoglia attributi e oggetti per abilità usata.",
+            "skillsHeading": "Oggetti per abilità usata"
+        },
+        "jobBoards": {
+            "title": "Bacheche degli incarichi",
+            "intro": "'''{boardName}''' è una {jobBoardLink} a {location}, in {region}. Le tabelle qui sotto descrivono la gamma di richieste e ricompense che questa bacheca può offrire.",
+            "jobBoardLinkText": "bacheca degli incarichi",
+            "collectionIntro": "Le bacheche degli incarichi offrono ogni settimana una serie di incarichi uguale per tutti. L'accesso a un incarico dipende dal tuo livello di reputazione con la fazione richiesta. La pagina di ogni bacheca elenca le possibili richieste e ricompense; le bacheche con più fazioni indicano la fazione di accesso di ogni richiesta.",
+            "mechanicsNote": "Gli incarichi cambiano il lunedì alle 00:00 UTC. Puoi avere {jobSlots} incarichi contemporaneamente. Gli incarichi accettati si possono consegnare per altre {handInWeeks} settimane dopo la fine della loro rotazione. Per consegnare serve l'intera quantità nel luogo della bacheca; gli oggetti in banca contano solo se in quel luogo c'è una banca.",
+            "seoDescription": "Richieste possibili, quantità stimate, requisiti di reputazione di fazione e ricompense di {boardName}.",
+            "accessNote": "I requisiti qui sotto usano il tuo livello di reputazione con {faction}. Gli incarichi settimanali sono uguali per tutti i giocatori, e i livelli di fazione più alti sbloccano altre fasce. Ogni fascia paga le ricompense garantite indicate su ogni incarico generato.",
+            "accessNoteMultipleFactions": "Questa bacheca offre incarichi per {factions}. Incarichi diversi richiedono livelli di reputazione con fazioni diverse. La colonna Fazione di accesso segue il tema di fazione assegnato a ciascuna richiesta. Le ricompense attuali possono includere la reputazione di entrambe le fazioni; per verificare il livello richiesto, usa la fazione di accesso della richiesta.",
+            "requestsNote": "Le righe sono ordinate per tipo di oggetto, nome dell'oggetto, qualità e livello di fazione; le righe solo alternative seguono le richieste dirette della stessa qualità. I temi assegnati sono riportati a titolo informativo e non limitano le ricompense attuali. I temi di fazione indicano di quale fazione è richiesto il livello. Insiemi di temi diversi usano righe separate. I livelli di fazione sono requisiti minimi della fascia dell'incarico, non quantità né limiti massimi alla reputazione del giocatore. La colonna delle alternative mostra le fasce in cui la qualità della riga può sostituire una qualità richiesta inferiore. Un trattino indica che quell'uso manca da questa stima. Gli intervalli di quantità combinano richieste dirette e alternative tra fasce e pagamenti; le quantità intermedie e le combinazioni di righe non sono garantite.",
+            "rewardsNote": "Le ricompense garantite e le estrazioni casuali sono elencate separatamente, anche quando pagano la stessa cosa. Ogni incarico generato paga le ricompense garantite della sua fascia. Le estrazioni usano tutto l'insieme della bacheca attivo, senza corrispondenza con i temi delle richieste, e il valore bonus si aggiunge al budget ordinario di estrazione. I temi delle ricompense assegnati sono informativi. Zero significa che una ricompensa può mancare. I pesi di estrazione confrontano le ricompense idonee a ogni estrazione e non sono probabilità per incarico.",
+            "qualityNote": "Questi sono pesi relativi per la qualità richiesta inizialmente, prima delle sostituzioni dovute agli obiettivi e dei limiti di qualità. Non sono percentuali finali. Una qualità di creazione deve rientrare nel valore della ricompensa garantita più il budget ordinario di estrazione, senza il valore bonus; se nessuna rientra, resta la qualità più bassa. I sostituti di qualità superiore usano il numero di richieste arrotondato, arrotondano per eccesso ad almeno uno e devono avere un moltiplicatore di valore strettamente maggiore. I sostituti non hanno bisogno di un peso di estrazione positivo e non si possono mescolare in una stessa consegna.",
+            "archiveTitle": "Archivio degli incarichi delle bacheche",
+            "navigation": {
+                "previous": "← Settimana precedente",
+                "next": "Settimana successiva →"
+            },
+            "archiveIntro": "Questo archivio raccoglie gli incarichi offerti da ogni bacheca in ciascuna rotazione settimanale salvata. Apri una settimana per vederne gli incarichi, raggruppati per bacheca e livello di reputazione.",
+            "archiveSeoDescription": "Archivi settimanali delle bacheche degli incarichi di WalkScape, con oggetti richiesti, alternative di qualità superiore, ricompense e requisiti di reputazione di fazione.",
+            "archiveUpdateNotice": "Questo archivio registra le offerte di incarichi settimanali salvate. L'intervallo di date di ogni settimana identifica la rotazione a cui appartengono i suoi incarichi.",
+            "weekTitle": "Settimana {weekNumber}",
+            "weekPageTitle": "Archivio degli incarichi delle bacheche — Settimana {weekNumber}",
+            "rotationDates": "Dal {startsAt} al {endsAt} (UTC)",
+            "weekPeriod": "'''{weekLink}''' — {dateRange}",
+            "handInDeadline": "Scadenza per consegnare gli incarichi accettati: {deadline}.",
+            "reputationLevelHeading": "Livello di reputazione {level}",
+            "noWeeklyJobs": "Non ci sono incarichi per questa bacheca in questa rotazione.",
+            "noCurrentJobs": "Non sono stati raccolti incarichi per la rotazione attuale.",
+            "noArchivedWeeks": "Non è stata ancora raccolta nessuna rotazione settimanale.",
+            "fineItemsTheme": "Oggetti pregiati",
+            "unconfirmedFaction": "Non confermata",
+            "guaranteed": "Garantita",
+            "randomDraw": "Estrazione casuale",
+            "noRequests": "Con questa stima non ci sono richieste generate disponibili.",
+            "noRewards": "Con questa stima non ci sono ricompense generate disponibili.",
+            "reputationReward": "Reputazione con {name}",
+            "experienceReward": "Esperienza di {name}",
+            "days": "{count} giorni",
+            "headings": {
+                "access": "Requisiti di fazione e incarichi settimanali",
+                "requests": "Richieste possibili",
+                "rewards": "Ricompense possibili",
+                "quality": "Scelta della qualità",
+                "current": "Incarichi della settimana",
+                "archiveWeeks": "Settimane salvate",
+                "weeklyJobs": "Incarichi",
+                "boards": "Bacheche degli incarichi"
+            },
+            "labels": {
+                "factionLevel": "Livello di reputazione<br>di fazione richiesto",
+                "jobsPerWeek": "Incarichi a settimana",
+                "guaranteedRewards": "Ricompense garantite",
+                "bonusJobs": "Incarichi bonus<br>stimati a settimana",
+                "variant": "Qualità / Variante",
+                "week": "Settimana",
+                "rotationDates": "Rotazione (UTC)",
+                "weeklyJobCount": "Incarichi",
+                "estimatedQuantity": "Quantità<br>stimata",
+                "requestedAtLevel": "Richiesto al<br>livello di fazione",
+                "alternativeAtLevel": "Alternativa di qualità superiore<br>al livello di fazione",
+                "payment": "Pagamento",
+                "estimatedPerJob": "Quantità stimata<br>per incarico",
+                "drawWeight": "Peso relativo<br>di estrazione",
+                "requestThemes": "Temi assegnati<br><small>(informativi)</small>",
+                "accessFaction": "Fazione di accesso",
+                "faction": "Fazione",
+                "rotation": "Rotazione"
+            }
+        },
+        "keywords": {
+            "activitiesHeading": "Parole chiave delle attività",
+            "activitiesIntro": "Queste parole chiave identificano i tipi di {activitiesLink}, compresi quelli conteggiati dagli obiettivi. Descrivono l'attività in sé; l'equipaggiamento necessario per iniziare un'attività è elencato in Equipaggiamento.",
+            "activityRequirementIntro": "Un'attività può richiedere un oggetto equipaggiato con una determinata parola chiave. Per esempio, {activityLink} richiede equipaggiamento {pickaxeKeywordLink}.",
+            "bannedIntro": "Le parole chiave vietate limitano le combinazioni di equipaggiamento. Per esempio, {sickleLink} e {macheteLink} hanno entrambi {foragingKeywordLink}, quindi non si possono equipaggiare insieme. L'etichetta non significa che gli oggetti siano vietati del tutto.",
+            "bannedKeyword": "(Parola chiave vietata)",
+            "blueprintHeading": "Parole chiave dei progetti",
+            "blueprintIntro": "Queste parole chiave classificano i progetti, oggetti che sbloccano permanentemente delle ricette quando vengono usati.",
+            "consumableHeading": "Parole chiave dei consumabili",
+            "consumableIntro": "Queste parole chiave classificano i {consumablesLink}, tra cui cibi, bevande, esche da pesca e memosfere. Possono anche essere controllate dagli obiettivi.",
+            "containerHeading": "Parole chiave dei contenitori",
+            "containerIntro": "Queste parole chiave classificano i {containersLink} che si possono trovare e aprire per ottenere ricompense.",
+            "currencyHeading": "Parole chiave delle valute",
+            "currencyIntro": "Queste parole chiave classificano le {currenciesLink}. Le parole chiave del peso sono elencate a parte qui sotto.",
+            "eggHeading": "Parole chiave delle uova di animali domestici",
+            "eggIntro": "Queste parole chiave classificano le {eggsLink}, compreso il modo in cui un uovo è stato ottenuto. Una parola chiave può comparire qui e in un'altra sezione di oggetti, se la usano entrambi i tipi.",
+            "equipmentHeading": "Parole chiave dell'equipaggiamento",
+            "equipmentIntro": "Queste parole chiave classificano l'{equipmentLink}, compresi gli oggetti indossabili e gli {toolsLink}. Servono a identificare l'equipaggiamento, a controllare i requisiti delle attività e a limitare quali oggetti si possono equipaggiare insieme.",
+            "intro": "Le parole chiave sono il modo in cui il gioco classifica gli oggetti e controlla i requisiti di attività, oggetti, obiettivi e altro. Gli elenchi qui sotto raggruppano le parole chiave per gli elementi che le usano. Una parola chiave può comparire in più sezioni; peso, set di equipaggiamento e parole chiave di ricerca hanno sezioni dedicate.",
+            "itemSetsHeading": "Parole chiave dei set di equipaggiamento",
+            "itemSetsIntro": "Queste parole chiave indicano l'appartenenza a un set di equipaggiamento. L'appartenenza a un set può influire su attributi, percorsi e requisiti delle attività. I set da immersione, per esempio, sono richiesti per diverse zone sottomarine.",
+            "links": {
+                "activities": "attività",
+                "consumables": "consumabili",
+                "containers": "contenitori",
+                "currencies": "valute",
+                "eggs": "uova di animali domestici",
+                "locations": "luoghi",
+                "materials": "materiali",
+                "recipes": "ricette",
+                "services": "servizi",
+                "tools": "strumenti"
+            },
+            "locationsHeading": "Parole chiave dei luoghi",
+            "locationsIntro": "Queste parole chiave classificano i {locationsLink} e i loro ambienti. Possono determinare dove si applicano gli attributi degli oggetti.",
+            "materialHeading": "Parole chiave dei materiali",
+            "materialIntro": "Queste parole chiave classificano i {materialsLink}. Possono servire anche a controllare i requisiti degli obiettivi.",
+            "page": {
+                "details": "Dettagli",
+                "families": {
+                    "jobBoards": "Bacheche degli incarichi",
+                    "terrainModifiers": "Modificatori del terreno"
+                },
+                "from": "Da",
+                "fullRequirement": "Consulta {objectLink} per il requisito completo ed eventuali altre restrizioni.",
+                "grantAmount": "Vale come {keywordCount} di questa parola chiave.",
+                "haveItemStack": "Avere una pila di {keywordCount} oggetti con {keywordLinks}.",
+                "historyRequirement": "Questa parola chiave è conteggiata dal requisito di progressione di {objectLink}.",
+                "holders": {
+                    "pets": "Animali domestici con questa parola chiave"
+                },
+                "intro": "{keywordName} è una parola chiave usata per classificare gli elementi del gioco e controllare i requisiti. Consulta {overviewLink} per la panoramica completa delle parole chiave.",
+                "itemsGained": "Ottieni {keywordCount} oggetti con {keywordLinks}.",
+                "itemsWithKeywordCrafted": "Crea {keywordCount} oggetti con {keywordLinks}.",
+                "notRequirement": "Non: {requirement}",
+                "object": "Elemento",
+                "objectType": "Tipo di elemento",
+                "petAttributes": "Attributi degli animali domestici",
+                "requirementHeadings": {
+                    "abilities": "Requisiti delle abilità",
+                    "achievements": "Requisiti degli obiettivi",
+                    "activities": "Requisiti delle attività",
+                    "conditions": "Requisiti degli attributi",
+                    "locations": "Requisiti dei luoghi",
+                    "pets": "Requisiti per l'esperienza degli animali domestici",
+                    "recipes": "Requisiti delle ricette",
+                    "routes": "Requisiti dei percorsi",
+                    "services": "Requisiti dei servizi",
+                    "terrainModifiers": "Requisiti del terreno"
+                },
+                "restriction": "Questa è una parola chiave vietata: non puoi equipaggiare contemporaneamente più oggetti del suo gruppo di restrizione. Limita le combinazioni di equipaggiamento, ma non impedisce di usare gli oggetti.",
+                "restrictionsHeading": "Parola chiave vietata",
+                "seoDescription": "Scopri la parola chiave {keywordName} di WalkScape: elementi corrispondenti, restrizioni sull'equipaggiamento, requisiti, abilità e percorsi.",
+                "serviceRequirement": "Richiede un servizio di livello {serviceTier} con {keywordLink}.",
+                "sharedRestriction": "Le seguenti parole chiave appartengono allo stesso gruppo di restrizione e sono anch'esse in conflitto con questa parola chiave:",
+                "to": "A",
+                "type": "Tipo",
+                "weight": "Gli oggetti con questa parola chiave del peso hanno una pila massima nell'inventario di {stackSize}."
+            },
+            "recipesHeading": "Parole chiave delle ricette",
+            "recipesIntro": "Queste parole chiave identificano i tipi di {recipesLink}, come le ricette di cucina, dei panini e di fusione dei minerali. Possono servire anche a conteggiare gli obiettivi.",
+            "restrictionGroupsIntro": "Parole chiave diverse possono condividere un gruppo di restrizione. {fishingRodLink}, {fishingNetLink}, {fishingSpearLink} e {fishingCageLink} appartengono allo stesso gruppo, quindi gli oggetti con queste parole chiave non si possono equipaggiare insieme. Le parole chiave soggette a restrizione qui sotto sono segnate con {bannedKeywordLabel}.",
+            "searchHeading": "Parole chiave di ricerca",
+            "searchIntro": "Le parole chiave solo di ricerca aiutano a filtrare gli oggetti per abilità, ambito dell'attributo, regione o categoria. I link qui sotto portano alle pagine dei relativi argomenti; queste parole chiave di ricerca non hanno una pagina propria.",
+            "seoDescription": "Esplora le parole chiave di WalkScape per tipo di oggetto ed elemento, comprese restrizioni sull'equipaggiamento, peso e dimensione delle pile, set di equipaggiamento e filtri di ricerca.",
+            "servicesHeading": "Parole chiave dei servizi",
+            "servicesIntro": "Queste parole chiave classificano i {servicesLink} usati per le ricette di manifattura. {cursedKeywordLink} identifica i servizi con effetti negativi.",
+            "stackSize": "(Pila massima: {stackSize})",
+            "weightHeading": "Parole chiave del peso",
+            "weightIntro": "Le parole chiave del peso determinano il numero massimo di oggetti in una pila dell'inventario. Sono elencate dalla più leggera alla più pesante."
+        },
+        "tips": {
+            "intro": "I suggerimenti sono messaggi che spiegano o danno informazioni sulle meccaniche del gioco.",
+            "title": "Suggerimenti"
         }
     },
     "shared": {
@@ -898,7 +1349,14 @@
             "value": "Valore",
             "valueWithStack": "Valore<br>singolo<br><small>(pila)</small>",
             "variations": "Varianti",
-            "wear": "W.E.A.R."
+            "wear": "W.E.A.R.",
+            "equipment": "Equipaggiamento",
+            "gear": "Equipaggiamento",
+            "lootItems": "Oggetti da bottino",
+            "mainSkill": "Abilità principale",
+            "pets": "Animali domestici",
+            "qualityRarity": "Qualità/Rarità",
+            "tools": "Strumenti"
         },
         "requirements": {
             "achievementPointsPercentage": "Avere <icon i=\"achievement point\"/> <numberProgress />% del totale dei punti obiettivo.",
