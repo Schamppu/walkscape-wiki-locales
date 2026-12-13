@@ -1228,6 +1228,7 @@
             "activities": "Activities",
             "activitiesWithFactionReputationRewards": "Activities With Faction Reputation Rewards",
             "activityName": "Activity Name",
+            "allLocations": "All Locations",
             "amount": "{itemQuantity}<big>x</big>",
             "artisanRecipe": "Artisan Recipe",
             "attribute": "Attribute",
