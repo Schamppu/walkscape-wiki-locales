@@ -6,6 +6,11 @@
         }
     },
     "editorial": {
+        "trading": {
+            "title": "Trading",
+            "seoDescription": "Learn how to trade banked items with other players in WalkScape, review offers and claim deliveries or refunds from your mailbox.",
+            "updateNote": "The community maintains this guide. WalkScape Wiki Builder updates the language selector, page title, image and metadata."
+        },
         "cosmetics": {
             "acquisition": {
                 "defaultUnlock": "Always available."
@@ -89,6 +94,19 @@
             "primaryItemsIntro": "These are the primary items in this set. To see all the items, visit {keywordPageLink}.",
             "regionalHeading": "Regional Sets",
             "tailoredHeading": "Tailored Sets",
+            "player": {
+                "heading": "Player Gear Sets",
+                "imageAlt": "Example of a saved gear set in WalkScape",
+                "intro": "You can save your own combinations of gear and tools for different activities. For example, you might keep separate sets for [[Special:MyLanguage/Mining|Mining]], [[Special:MyLanguage/Fishing|Fishing]] and [[Special:MyLanguage/Travelling (Mechanics)|Travelling]]. You can mix items from any of the sets listed above.",
+                "equipHeading": "Equipping Gear Sets",
+                "equip": "Equip a saved set to switch your gear and tools in one go.",
+                "bank": "If you equip a set at a [[Special:MyLanguage/Banks|bank]], the game automatically withdraws the items you need from your bank.",
+                "missingItems": "If an item is missing or you do not meet its requirements, the game skips that item and equips the rest of the set.",
+                "queueHeading": "Action Queue",
+                "queue": "Use the [[Special:MyLanguage/Activities#actionQueueSection|Action Queue]] to switch gear sets before a queued action starts. If your route passes through a location with a bank, you can also queue a gear set withdrawal along the way.",
+                "sharingHeading": "Sharing Gear Sets",
+                "sharing": "To use a gear set someone has shared with you, copy its code to your clipboard and import it from the gear set list or editor. You can save the imported set without equipping it."
+            },
             "title": "Gear Sets",
             "unofficialHeading": "Unofficial Gear Sets",
             "unofficialIntro": "These wiki-maintained collections group related equipment by theme, region, or crafting progression.",
@@ -129,7 +147,7 @@
                     "passive": "Passive Abilities"
                 },
                 "seoDescription": "Abilities granted by WalkScape items, activities, and pets, including effects, requirements, cooldowns, and charges.",
-                "types": "* '''Item Abilities'''\n** {activeIcon} '''Active''' — Manually triggered by the player.\n** {passiveIcon} '''Passive''' — Always active, helping with travel or granting bonuses.\n** {consumableIcon} '''Consumable''' — Triggered by using a consumable item.\n* '''Activity Abilities'''\n** {activityIcon} '''Activity''' — Movement activities that teleport you after completing an action.\n** {emergencyIcon} '''Emergency''' — Emergency activities that return you to safety when you lack the items needed to travel normally.\n* '''Pet Abilities'''\n** {activeIcon} '''Active''' — Manually triggered by the player.\n** {passiveIcon} '''Passive''' — Always active, helping with travel or granting bonuses.",
+                "types": "* '''Item Abilities'''\n** {activeIcon} '''Active''' - Manually triggered by the player.\n** {passiveIcon} '''Passive''' - Always active, helping with travel or granting bonuses.\n** {consumableIcon} '''Consumable''' - Triggered by using a consumable item.\n* '''Activity Abilities'''\n** {activityIcon} '''Activity''' - Movement activities that teleport you after completing an action.\n** {emergencyIcon} '''Emergency''' - Emergency activities that return you to safety when you lack the items needed to travel normally.\n* '''Pet Abilities'''\n** {activeIcon} '''Active''' - Manually triggered by the player.\n** {passiveIcon} '''Passive''' - Always active, helping with travel or granting bonuses.",
                 "typesHeading": "Ability Types"
             },
             "notes": {
@@ -151,7 +169,7 @@
         },
         "achievements": {
             "collection": {
-                "intro": "Achievements are unlockables within the game. Unlocking achievements will earn {achievementPointsLink}. At certain amounts of achievement points, you can unlock special rewards. Some achievements may also give rewards on their own for unlocking them. Achievements have four difficulty levels: Easy, Normal, Hard, and Extreme. There is no relationship between the card colors and any feature of the achievements; they are purely based on which color matches best with the achievement image."
+                "intro": "Once you complete an achievement, claim it to receive {achievementPointsLink}. At certain amounts of achievement points, you can unlock special rewards. Some achievements also grant individual rewards. Achievements have four difficulty levels: Easy, Normal, Hard, and Extreme. There is no relationship between the card colors and any feature of the achievements; they are purely based on which color matches best with the achievement image."
             },
             "difficultyHeading": "{difficultyName} Achievements",
             "intro": {
@@ -167,13 +185,16 @@
                 "chestEligibility": "For activities involving more than one [[Special:MyLanguage/Skills|skill]], you can only receive [[Special:MyLanguage/Chests|chests]] for skills that have a level requirement.",
                 "craftingOutcome": "Where applicable, each skill level above a [[Special:MyLanguage/Recipes|recipe's]] requirement also grants +1 [[Special:MyLanguage/Quality Outcome|crafting outcome]] for the resulting crafted item, with no cap.",
                 "equipmentBonuses": "Only the primary skill determines which [[Special:MyLanguage/Equipment|equipment]] bonuses apply to an activity. Bonuses that apply to the primary skill also affect experience awarded to secondary skills.",
-                "finite": "'''Finite activities''' — [[Special:MyLanguage/Recipes|recipes]] and [[Special:MyLanguage/Travelling|travelling]] generally have a limited number of possible actions. For recipes, you select an amount up to the maximum allowed by your available materials, and the game estimates the required steps. Travelling continues until you reach the destination.",
+                "finite": "'''Finite activities''' - [[Special:MyLanguage/Recipes|recipes]] and [[Special:MyLanguage/Travelling|travelling]] generally have a limited number of possible actions. For recipes, you select an amount up to the maximum allowed by your available materials, and the game estimates the required steps. Travelling continues until you reach the destination.",
                 "inputHeading": "Input Activities",
                 "intro": "There are many '''activities''' to perform throughout the world of [[Special:MyLanguage/Arenum|Arenum]].",
                 "mostPopularHeading": "Most Popular Activities",
-                "movement": "'''[[Special:MyLanguage/Movement Activities|Movement activities]]''' — These move you to another location after one completed action. They include ordinary activities such as {ventureActivityLink}, as well as anti-softlock escape options such as {emergencyActivityLink} for locations you cannot otherwise leave with your current equipment.",
-                "nearInfinite": "'''Repeatable activities''' — Many gathering activities complete an action after a set number of steps and continue until you choose something else. For example, {activityLink} keeps producing pine logs while it can continue. Activities remain fully efficient until the inventory soft cap is reached, and can optionally stop when you become [[Special:MyLanguage/Overencumbered|overencumbered]].",
+                "movement": "'''[[Special:MyLanguage/Movement Activities|Movement activities]]''' - These move you to another location after one completed action. They include ordinary activities such as {ventureActivityLink}, as well as anti-softlock escape options such as {emergencyActivityLink} for locations you cannot otherwise leave with your current equipment.",
+                "nearInfinite": "'''Repeatable activities''' - Many gathering activities complete an action after a set number of steps and continue until you choose something else. For example, {activityLink} keeps producing pine logs while it can continue. Activities remain fully efficient until the inventory soft cap is reached, and can optionally stop when you become [[Special:MyLanguage/Overencumbered|overencumbered]].",
                 "noSecondaryActivities": "No activities give bonus {skillName} experience.",
+                "queueHeading": "Action Queue",
+                "queueImageAlt": "Example of queued actions in WalkScape",
+                "queueIntro": "You can queue up to 5 actions in the '''Action Queue''' including travel. For example, you can queue a trip to another location and start gathering when you arrive. You can also queue crafting or choose what happens when your inventory fills up, you finish a set number of actions, or you finish crafting.",
                 "seoDescription": "Activities are the actions a character can perform while walking in WalkScape.",
                 "skillGroupArtisan": "Artisan",
                 "skillGroupGathering": "Gathering",
@@ -266,6 +287,20 @@
                 "mechanicsLink": "How the game uses the attribute in calculations."
             },
             "intro": "Attributes affect how you perform actions and the rewards you receive in WalkScape. Below are the attributes you can encounter, with links to their mechanics and the items that provide them.",
+            "sources": {
+                "heading": "Attribute Sources",
+                "gear": "Gear grants its attributes while you wear it.",
+                "tools": "Tools grant their attributes while equipped in your tool slots.",
+                "collectibles": "Collectibles grant permanent attributes once you acquire them.",
+                "services": "Services at your current location can grant attributes for activities that use them.",
+                "pets": "Your summoned pet grants its attributes while it is with you.",
+                "fineInputs": "Using Fine materials can grant additional bonuses on eligible activities.",
+                "materials": "The materials you select for an activity can have attributes of their own.",
+                "consumables": "Consumables grant their attributes while you are using them.",
+                "skillLevel": "Exceeding an activity’s skill level requirement can increase your work efficiency.",
+                "abilities": "Using an ability can grant temporary attributes.",
+                "effects": "An active effect grants its attributes until the effect ends."
+            },
             "itemsIntro": "The following items all have a {attributeName} [[Special:MyLanguage/Attributes|attribute]].",
             "itemsLink": "Items With This Attribute",
             "mechanicsLink": "Mechanics Page",
@@ -282,6 +317,7 @@
                     "depositOnly": "Deposit Only",
                     "noDepositOrWithdraw": "Cannot Withdraw or Deposit",
                     "title": "Banks",
+                    "tradingNote": "You can [[Special:MyLanguage/Trading|trade with other players]] from anywhere using items from your bank. Visit the location of any of the full-service banks below to claim deliveries and refunds from your [[Special:MyLanguage/Mailbox (Service)|mailbox]].",
                     "withdrawOnly": "Withdraw Only"
                 },
                 "byAction": "Buildings by Action",
@@ -374,6 +410,7 @@
                 "coinsTitle": "Coins",
                 "collectiblesIntro": "'''Collectibles''' are special [[Special:MyLanguage/Items|items]] that require no [[Special:MyLanguage/Inventory|inventory]] space and get added automatically once found under your Character icon > Achievements > Special Items > Collectibles. If they have an effect, it will be applied permanently to your character. They cannot be sold or stack once obtained, and you can only have 1 of each. When obtained from an [[Special:MyLanguage/Activities|activity]], they drop from their own table, and thus do not take away other drop opportunities. Each collectible also grants 1 {achievementPointLink} helping you to progress towards rewards and unlocks.",
                 "consumablesIntro": "'''Consumables''' are [[Special:MyLanguage/Items|items]] typically made using [[Special:MyLanguage/Cooking#recipesSection|recipes]] from the [[Special:MyLanguage/Cooking|Cooking]] skill, or obtained from other [[Special:MyLanguage/Activities|activities]] and [[Special:MyLanguage/Chests|chests]].\n\nTo use a consumable on an [[Special:MyLanguage/Activities|activity]], you must be using enough of it to cover all the steps needed to complete one action.\n\nFor example, if one action of [[Special:MyLanguage/Rescue team|Rescue team]] takes you 5,667 steps, you need to use 6 [[Special:MyLanguage/Jelly sandwich|Jelly sandwiches]]. Each covers 1,000 steps, so 6 sandwiches provide 6,000 steps of coverage.",
+                "consumablesReactivation": "When you switch activities or recipes, your consumables turn off automatically. If you start the same activity or recipe again, they turn back on automatically unless you’ve changed or removed them.",
                 "craftedItems": {
                     "imageCaption": "A tool crafting screen, with quality chances shown under the Rewards section.",
                     "intro": "'''Crafted Items''' are [[Special:MyLanguage/Items|items]] such as tools, weapons, shields, and other [[Special:MyLanguage/Equipment|equipment]] made by the player using [[Special:MyLanguage/Skills#artisanSkillsSection|artisan skills]].",
@@ -425,7 +462,7 @@
                 "loreIntro": "'''Lore items''' are special [[Special:MyLanguage/Items|items]] that take up no {inventoryLink} space. Once found, they appear under your Character icon > {achievementsLink} > Special Items > Lore items. Any effects apply permanently to your character. Lore items cannot be sold and do not stack, so obtaining another copy provides no additional benefit. All current lore items are delivered in messages from the {mailboxLink}.",
                 "loreTitle": "Lore Items",
                 "materialsIntro": "'''Materials''' are resource [[Special:MyLanguage/Items|items]] gathered while training skills and used by [[Special:MyLanguage/Recipes|recipes]] to produce food, tools, weapons, shields, jewelry, and other items. Materials can also be obtained from [[Special:MyLanguage/Chests|chests]]. Materials with a fine version can replace a normal drop at a '''base rate of 1/100'''; fine materials sell for a higher price and improve crafting quality chances.",
-                "petEggsIntro": "Pet eggs are [[Special:MyLanguage/Items|items]] that the player gathers from activities or purchases at shops. Pet eggs can be '''claimed''' and then '''hatched''' into [[Special:MyLanguage/Pets|pets]] that can help you on your journeys.\n\nPet eggs also have a ''Rare'' version that can be received in place of the regular version at a '''base rate of 1/10'''. These can be hatched into rare versions of pets that have a different type and appearance.",
+                "petEggsIntro": "Pet eggs are [[Special:MyLanguage/Items|items]] that the player gathers from activities or purchases at shops. Unclaimed eggs follow the usual [[Special:MyLanguage/Trading|trading]] rules. For example, you can trade a [[Special:MyLanguage/Camel egg|Camel egg]], but you cannot trade a [[Special:MyLanguage/Golden frog egg|Golden frog egg]].\n\nWhen you '''claim''' an egg, it moves from your inventory to the Eggs menu and becomes '''bound to your character'''. You can no longer trade it. Once the egg has earned enough experience, open its egg view to hatch your [[Special:MyLanguage/Pets|pet]].\n\nPet eggs also have a ''Rare'' version that can be received in place of the regular version at a '''base rate of 1/10'''. These can be hatched into rare versions of pets that have a different type and appearance.",
                 "qualityColors": {
                     "blue": "Blue",
                     "gold": "Gold",
@@ -474,7 +511,7 @@
                     "title": "Unsellable Items"
                 },
                 "untradableItems": {
-                    "intro": "All the items that are ineligible for trading.",
+                    "intro": "All the items that are ineligible for [[Special:MyLanguage/Trading|trading]].",
                     "title": "Untradable Items"
                 },
                 "upgradedEquipment": {
@@ -665,8 +702,15 @@
             "title": "Job Boards",
             "intro": "'''{boardName}''' is a {jobBoardLink} at {location} in {region}. The tables below describe the range of requests and rewards this board may offer.",
             "jobBoardLinkText": "job board",
-            "collectionIntro": "Job boards offer a shared set of jobs each week. Access to a job depends on your reputation level with its required faction. Each board page lists possible requests and rewards; multi-faction boards identify the access faction for each request.",
-            "mechanicsNote": "Jobs rotate on Monday at 00:00 UTC. You may hold {jobSlots} jobs at once. Accepted jobs can be handed in for {handInWeeks} more weeks after their rotation ends. Hand-ins require the whole amount at the board's location; banked items count only when that location has a bank.",
+            "collectionIntro": "Job boards offer all players the same set of jobs each week. Each board's page lists the items it may request, the rewards it offers and the faction reputation required for each job.",
+            "mechanicsNote": "New jobs appear every Monday at 00:00 UTC. You can have up to '''{jobSlots} active jobs''' across all boards. When the weekly jobs change, you have '''{handInWeeks} more weeks''' to hand in jobs you accepted from the previous week.",
+            "help": {
+                "accept": "'''Accept a job.''' Once you've visited a board, you can accept its jobs from anywhere. Higher [[Special:MyLanguage/Faction Reputation|faction reputation]] unlocks harder jobs with greater rewards. If a board serves several factions, check which faction each job requires.",
+                "gather": "'''Gather the items.''' Tap the job to see the rewards and accepted qualities. Carry the items in your [[Special:MyLanguage/Inventory|inventory]] or leave them in your [[Special:MyLanguage/Banks|bank]] if the board's location has one.",
+                "handIn": "'''Return to the board.''' Hand in the full quantity at the board's location to collect your rewards.",
+                "fine": "'''[[Special:MyLanguage/Fine Items|Fine items]]''' - Fine items only count towards jobs that specifically request them.",
+                "protection": "'''[[Special:MyLanguage/Inventory#Favourited and Locked Items|Protected items]]''' - Locked items cannot be withdrawn or handed in for a job. The game asks for confirmation before handing in favourited items."
+            },
             "seoDescription": "Possible requests, estimated quantities, faction reputation requirements and rewards for {boardName}.",
             "accessNote": "The requirements below use your faction reputation level with {faction}. All players share the weekly jobs, with higher faction levels unlocking additional tiers. Each tier pays its listed guaranteed rewards on every generated job.",
             "accessNoteMultipleFactions": "This board offers jobs for {factions}. Different jobs require reputation levels with different factions. The Access Faction column follows each request's authored faction theme. Current reward payouts can include both factions' reputation; use the request's access faction when checking its level requirement.",
@@ -682,9 +726,9 @@
             "archiveSeoDescription": "Weekly WalkScape job-board archives, including requested items, higher-quality alternatives, rewards and faction reputation requirements.",
             "archiveUpdateNotice": "This archive records saved weekly job offers. Each week's date range identifies the rotation its jobs belong to.",
             "weekTitle": "Week {weekNumber}",
-            "weekPageTitle": "Job Board Jobs Archive — Week {weekNumber}",
+            "weekPageTitle": "Job Board Jobs Archive - Week {weekNumber}",
             "rotationDates": "{startsAt} to {endsAt} (UTC)",
-            "weekPeriod": "'''{weekLink}''' — {dateRange}",
+            "weekPeriod": "'''{weekLink}''' - {dateRange}",
             "handInDeadline": "Accepted-job hand-in deadline: {deadline}.",
             "reputationLevelHeading": "Reputation Level {level}",
             "noWeeklyJobs": "No jobs are listed for this board in this rotation.",
@@ -710,6 +754,7 @@
             "experienceReward": "{name} experience",
             "days": "{count} days",
             "headings": {
+                "howJobsWork": "How Jobs Work",
                 "access": "Faction Requirements and Weekly Jobs",
                 "requests": "Possible Requests",
                 "rewards": "Possible Rewards",
@@ -849,6 +894,18 @@
                     "urban": "Urban Areas"
                 },
                 "highestPopulation": "Highest Population Locations",
+                "map": {
+                    "heading": "Discovering Locations",
+                    "imageAlt": "The map shows Frostbite Mountain as visited, Norsack Plains as rumoured and an unexplored glacier labelled Unknown.",
+                    "appearance": "World map",
+                    "visited": "Visited",
+                    "visitedDescription": "Once you visit a location, the map shows its name and normal icon without a discovery badge.",
+                    "rumoured": "Rumoured",
+                    "rumouredDescription": "If you hear a rumour about a location you haven't visited, the map reveals its name and shows a rumour badge above its icon.",
+                    "unexplored": "Unexplored",
+                    "unexploredDescription": "An unvisited location next to a discovered location appears as “Unknown” with a question mark above its icon unless you've heard a rumour about it.",
+                    "hidden": "Other unvisited locations stay hidden until you discover a neighbouring location or hear a rumour about them."
+                },
                 "intro": "Locations in [[Special:MyLanguage/Arenum|Arenum]], grouped by region and area type."
             },
             "conditions": {
@@ -898,14 +955,14 @@
                 "unlock": "This ability is unlocked at level {unlockLevel}."
             },
             "collection": {
-                "experience": "Pets gain experience towards hatching or leveling up when selected as the active pet or egg and completing an action in an activity that meets the requirements for the pet. Eggs do not have any requirements. Pets gain 1 experience point per step spent on the activity, including steps used from the step bank. For example, completing an activity action that takes 50 steps awards 50 pet experience. Double action, double rewards, and XP attributes do not affect the amount of pet experience earned.",
-                "intro": "Pets are companions that you can summon to join and aid you on your travels in Arenum. Pets hatch from [[Special:MyLanguage/Pet Eggs|pet eggs]] that can be found by doing some activities or by purchasing them from shops.",
+                "experience": "Pets gain experience towards hatching or leveling up when selected as the active pet or egg and completing an action in an activity that meets the requirements for the pet. Eggs do not have any requirements. Pets gain 1 experience point per step spent on the activity, including steps used from the step bank. For example, completing an activity action that takes 50 steps awards 50 pet experience. Double action, double rewards, and XP attributes do not affect the amount of pet experience earned.\n\nOnce your egg has enough experience, open its egg view to hatch it. Pets level up automatically within the juvenile stage. The level at which a pet can become an adult varies by pet. When your pet is ready, open its pet view to make it grow.",
+                "intro": "Pets are companions that you can summon to join and aid you on your travels in Arenum. Pets hatch from [[Special:MyLanguage/Pet Eggs|pet eggs]] that can be found by doing some activities or by purchasing them from shops. You can incubate one egg and have one pet summoned at the same time.",
                 "petEggName": "Pet Egg Name",
                 "xpRequirement": "XP Requirement"
             },
             "experience": {
-                "changeToAdult": "This pet will become an '''Adult''' when it reaches level {targetLevel}.",
-                "changeToJuvenile": "This pet will become a '''Juvenile''' when it reaches level {targetLevel}.",
+                "changeToAdult": "Open the pet view to grow this pet into an '''Adult''' at level {targetLevel}.",
+                "changeToJuvenile": "Open the egg view to hatch this pet as a level {targetLevel} '''Juvenile'''.",
                 "xpGain": "Requires an additional {additionalExperience} experience to advance to level {targetLevel}. ({totalExperience} total experience required)"
             },
             "infobox": {
@@ -962,12 +1019,12 @@
             }
         },
         "rewardProgress": {
-            "achievementIntro": "'''Achievement Points''' are given for completing {achievementsLink} and obtaining {collectiblesLink}. Different difficulties of achievements award different amounts of achievement points, and each collectible awards one achievement point.",
+            "achievementIntro": "'''Achievement Points''' are awarded for claiming completed {achievementsLink} and obtaining {collectiblesLink}. Completing an achievement alone does not award its points. You must claim it first. Different difficulties of achievements award different amounts of achievement points, and each collectible awards one achievement point.",
             "achievementTitle": "Achievement Points",
             "checkpointHeading": "Check Point Unlocks",
-            "checkpointLabel": "'''Check Point Unlocks''' — These rewards become available at fixed achievement-point checkpoints and remain unlocked.",
+            "checkpointLabel": "'''Check Point Unlocks''' - These rewards become available at fixed achievement-point checkpoints and remain unlocked.",
             "collection": {
-                "intro": "Faction Reputation is a measure of your acceptance with each of the major in-game political factions. Currently those include [[Special:MyLanguage/Jarvonia|Jarvonia]], [[Special:MyLanguage/Trellin|Trellin]], [[Special:MyLanguage/Erdwise|Erdwise]], [[Special:MyLanguage/Halfling Rebels|The Halfling Rebels]], and [[Special:MyLanguage/Syrenthia|Syrenthia]]. Faction Reputation is tightly linked to the Jobs and [[Special:MyLanguage/Job Boards|Job Boards]], and provide a lot of rewards for your hard work in the different realms, guilds, and factions around [[Special:MyLanguage/Arenum|Arenum]]! In addition to geographical realms, Guilds are also planned to use this system in the future.\n\nThe Faction Reputation system enables you to level up your reputation in the different in-game realms. This currently may grant you some [[Special:MyLanguage/Skill Experience|Skill Experience]], [[Special:MyLanguage/Items|Items]], [[Special:MyLanguage/Cosmetics|Cosmetic]] rewards, or even access to some special [[Special:MyLanguage/Shops|Shops]]. In this future this may include expanded access to services, shop discounts, new routes, buildings, and cosmetic titles.",
+                "intro": "Faction Reputation is a measure of your standing with each of the major political factions in [[Special:MyLanguage/Arenum|Arenum]]. These include [[Special:MyLanguage/Jarvonia|Jarvonia]], [[Special:MyLanguage/Trellin|Trellin]], [[Special:MyLanguage/Erdwise|Erdwise]], [[Special:MyLanguage/Halfling Rebels|The Halfling Rebels]], and [[Special:MyLanguage/Syrenthia|Syrenthia]]. Faction Reputation can be earned by completing jobs from [[Special:MyLanguage/Job Boards|Job Boards]] and through certain activities and rewards.\n\nEach faction reputation level unlocks a new [[Special:MyLanguage/Titles|title]] that you can equip on your character. You may also receive other rewards, including [[Special:MyLanguage/Skill Experience|Skill Experience]], [[Special:MyLanguage/Items|Items]], [[Special:MyLanguage/Cosmetics|Cosmetics]], and access to special [[Special:MyLanguage/Shops|Shops]]. Some factions continue to grant rewards at regular reputation intervals after reaching their highest reputation level.",
                 "title": "Faction Reputation"
             },
             "cosmetic": "{cosmeticName} Cosmetic",
@@ -978,7 +1035,7 @@
             "rewardsIntro": "There are two types of rewards that can be obtained from achievement points:",
             "special": "Special",
             "totalProgressHeading": "Total Progress Unlocks",
-            "totalProgressLabel": "'''Total Progress Unlocks''' — You gain these rewards based on your total achievement progress and can lose access if more achievement points become available.",
+            "totalProgressLabel": "'''Total Progress Unlocks''' - You gain these rewards based on your total achievement progress and can lose access if more achievement points become available.",
             "tracksHeading": "Faction Reward Tracks"
         },
         "routes": {
@@ -1048,11 +1105,11 @@
                 "optionsHeading": "Cosmetics Options"
             },
             "collection": {
-                "advancedTier": "{serviceTierIcon} '''Advanced Service''' — Used for recipes with a skill level requirement of 50 or above.",
-                "basicTier": "{serviceTierIcon} '''Basic Service''' — Used for recipes with a skill level requirement below 50.",
+                "advancedTier": "{serviceTierIcon} '''Advanced Service''' - Used for recipes with a skill level requirement of 50 or above.",
+                "basicTier": "{serviceTierIcon} '''Basic Service''' - Used for recipes with a skill level requirement below 50.",
                 "intro": "'''Services''' provide access to artisan skill actions and other useful features, such as changing your character's appearance and receiving mail.",
                 "levelsHeading": "Levels",
-                "levelsIntro": "There are two tiers of artisan services.",
+                "levelsIntro": "There are two tiers of artisan services. On the world map, the border colour of each service icon shows its tier.",
                 "skillHeading": "{skillLink} Services"
             },
             "disambiguation": {
@@ -1082,7 +1139,7 @@
                 }
             },
             "pageDesc": {
-                "mailbox": "The '''Mailbox''' is a [[Special:MyLanguage/Services|service]] that allows players to receive mail and claim attached items.\n\nMailboxes are available in locations that have a [[Special:MyLanguage/Banks|bank]] available. The Mailbox can also be opened from the inventory, but items may only be claimed while at a full service bank.\n\nThe mailbox was introduced as part of the wider development of upcoming trading features, but as of now trading and sending items or mail to other players are not possible. The Mailbox currently provides a way for the developers to send mail, rewards, and other surprises to players, and it is planned to support future systems such as trade deliveries and event rewards.",
+                "mailbox": "The '''Mailbox''' is a [[Special:MyLanguage/Services|service]] that allows players to receive mail and claim attached items.\n\nMailboxes are available at all full-service [[Special:MyLanguage/Banks|banks]]. You can view your mail from your [[Special:MyLanguage/Inventory|inventory]] at any location, but you must be at a full-service bank to claim attached items.\n\nThe Mailbox is used to deliver items received through [[Special:MyLanguage/Trading|trading with other players]]. When a trade is completed, the items you receive are delivered to your Mailbox. If a trade is rejected, the items you offered are returned through your Mailbox.\n\nThe developers may also use the Mailbox to distribute announcements, event rewards, and other gifts, including birthday rewards celebrating the anniversary of your character's creation.",
                 "mysteriousMerchant": "The '''Mysterious Merchant''' offers the service of trading chest loot for chest specific chips and then selling chest loot for the ships. There is a 1:4 rate between selling and buying.",
                 "skilling": "The '''{serviceName}''' is the service needed for most {skillLink} [[Special:MyLanguage/Recipes|recipes]].",
                 "wardrobe": "The '''Wardrobe''' service allows your character to change or apply different [[Special:MyLanguage/Cosmetics|cosmetics]] you have gained or purchased. Wardrobes are generally available in every city."

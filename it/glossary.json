@@ -29,7 +29,7 @@
         },
         "achievements": {
             "collection": {
-                "intro": "Gli obiettivi sono traguardi da sbloccare nel gioco. Sbloccando gli obiettivi otterrai {achievementPointsLink}. Al raggiungimento di determinate quantità di punti obiettivo puoi sbloccare ricompense speciali. Alcuni obiettivi possono anche dare ricompense proprie quando vengono sbloccati. Gli obiettivi hanno quattro livelli di difficoltà: Facile, Normale, Difficile ed Estremo. Il colore delle carte non ha alcun legame con le caratteristiche degli obiettivi: dipende solo da quale colore si abbina meglio all'immagine dell'obiettivo."
+                "intro": "Dopo aver completato un obiettivo, riscattalo per ottenere {achievementPointsLink}. Al raggiungimento di determinate quantità di punti obiettivo puoi sbloccare ricompense speciali. Alcuni obiettivi offrono anche ricompense individuali. Gli obiettivi hanno quattro livelli di difficoltà: Facile, Normale, Difficile ed Estremo. Il colore delle carte non ha alcun legame con le caratteristiche degli obiettivi: dipende solo da quale colore si abbina meglio all'immagine dell'obiettivo."
             },
             "difficultyHeading": "Obiettivi {difficultyName}",
             "intro": {
@@ -128,6 +128,7 @@
                     "depositOnly": "Solo deposito",
                     "noDepositOrWithdraw": "Impossibile prelevare o depositare",
                     "title": "Banche",
+                    "tradingNote": "Puoi [[Special:MyLanguage/Trading|scambiare oggetti con altri giocatori]] ovunque ti trovi usando gli oggetti che hai in banca. Visita la località di una delle banche con servizio completo elencate qui sotto per ritirare gli oggetti ricevuti o restituiti nella [[Special:MyLanguage/Mailbox (Service)|casella di posta]].",
                     "withdrawOnly": "Solo prelievo"
                 },
                 "byAction": "Edifici per azione",
@@ -214,7 +215,7 @@
                 "currenciesIntro": "Le '''valute''' servono a pagare oggetti e servizi. Le [[Special:MyLanguage/Coins|monete]] sono la valuta generale. Le valute speciali qui sotto si usano in negozi particolari o con il [[Special:MyLanguage/Mysterious Merchant|Mercante Misterioso]]. Consulta la pagina di ogni oggetto per le sue fonti e i suoi usi.",
                 "currenciesTitle": "Valute",
                 "materialsIntro": "I '''materiali''' sono [[Special:MyLanguage/Items|oggetti]] risorsa raccolti allenando le abilità e usati dalle [[Special:MyLanguage/Recipes|ricette]] per produrre cibo, strumenti, armi, scudi, gioielli e altri oggetti. I materiali si possono ottenere anche dai [[Special:MyLanguage/Chests|forzieri]]. I materiali che hanno una versione pregiata possono sostituire un normale rilascio con un '''tasso base di 1/100'''; i materiali pregiati si vendono a un prezzo più alto e migliorano le probabilità di qualità nella creazione.",
-                "petEggsIntro": "Le uova di animali domestici sono [[Special:MyLanguage/Items|oggetti]] che il giocatore raccoglie dalle attività o acquista nei negozi. Le uova possono essere '''riscattate''' e poi fatte '''schiudere''', dando vita ad [[Special:MyLanguage/Pets|animali domestici]] che possono aiutarti nei tuoi viaggi.\n\nLe uova hanno anche una versione ''Rara'' che può essere ricevuta al posto di quella normale con una '''probabilità base di 1/10'''. Da queste nascono versioni rare degli animali domestici, con tipo e aspetto diversi.",
+                "petEggsIntro": "Le uova di animali domestici sono [[Special:MyLanguage/Items|oggetti]] che il giocatore raccoglie dalle attività o acquista nei negozi. Le uova non ancora riscattate seguono le normali regole di [[Special:MyLanguage/Trading|scambio]]. Ad esempio, puoi scambiare un [[Special:MyLanguage/Camel egg|uovo di cammello]], ma non un [[Special:MyLanguage/Golden frog egg|uovo di rana dorata]].\n\nQuando '''riscatti''' un uovo, questo passa dall’inventario al menu delle uova e diventa '''vincolato al tuo personaggio'''. Non puoi più scambiarlo. Quando l’uovo ha accumulato abbastanza esperienza, apri la sua schermata per farlo schiudere e ottenere il tuo [[Special:MyLanguage/Pets|animale domestico]].\n\nLe uova hanno anche una versione ''Rara'' che può essere ricevuta al posto di quella normale con una '''probabilità base di 1/10'''. Da queste nascono versioni rare degli animali domestici, con tipo e aspetto diversi.",
                 "supporterDesignedItems": {
                     "intro": "Di seguito sono elencati tutti gli [[Special:MyLanguage/Equipment | equipaggiamenti e strumenti]] suggeriti dai leader del culto attualmente presenti nel gioco."
                 },
@@ -235,7 +236,7 @@
                     "title": "Oggetti non vendibili"
                 },
                 "untradableItems": {
-                    "intro": "Tutti gli oggetti che non possono essere scambiati.",
+                    "intro": "Tutti gli oggetti che non possono essere [[Special:MyLanguage/Trading|scambiati]].",
                     "title": "Oggetti non scambiabili"
                 }
             },
@@ -468,8 +469,8 @@
                 "unlock": "Questa abilità viene sbloccata al livello {unlockLevel}."
             },
             "experience": {
-                "changeToAdult": "Questo animale domestico diventerà '''Adulto''' quando raggiungerà il livello {targetLevel}.",
-                "changeToJuvenile": "Questo animale domestico diventerà '''Giovane''' quando raggiungerà il livello {targetLevel}.",
+                "changeToAdult": "Apri la schermata dell’animale per farlo diventare '''Adulto''' al livello {targetLevel}.",
+                "changeToJuvenile": "Apri la schermata dell’uovo per farlo schiudere e ottenere un animale '''Giovane''' di livello {targetLevel}.",
                 "xpGain": "Richiede {additionalExperience} esperienza aggiuntiva per avanzare al livello {targetLevel}. ({totalExperience} esperienza totale richiesta)"
             },
             "infobox": {
@@ -517,12 +518,12 @@
             "secondaryOutputs": "Risultati secondari della ricetta"
         },
         "rewardProgress": {
-            "achievementIntro": "I '''punti obiettivo''' si ottengono completando {achievementsLink} e trovando {collectiblesLink}. Gli obiettivi di difficoltà diverse assegnano quantità diverse di punti obiettivo, e ogni collezionabile assegna un punto obiettivo.",
+            "achievementIntro": "I '''punti obiettivo''' si ottengono riscattando gli {achievementsLink} completati e trovando {collectiblesLink}. Per ricevere i punti non basta completare un obiettivo. Devi anche riscattarlo. Gli obiettivi di difficoltà diverse assegnano quantità diverse di punti obiettivo, e ogni collezionabile assegna un punto obiettivo.",
             "achievementTitle": "Punti obiettivo",
             "checkpointHeading": "Sblocco dei checkpoint",
             "checkpointLabel": "'''Sblocco dei checkpoint''' — Queste ricompense diventano disponibili a soglie fisse di punti obiettivo e restano sbloccate.",
             "collection": {
-                "intro": "La reputazione di fazione misura quanto sei accettato da ciascuna delle principali fazioni politiche del gioco. Attualmente sono [[Special:MyLanguage/Jarvonia|Jarvonia]], [[Special:MyLanguage/Trellin|Trellin]], [[Special:MyLanguage/Erdwise|Erdwise]], [[Special:MyLanguage/Halfling Rebels|i Ribelli Halfling]] e [[Special:MyLanguage/Syrenthia|Syrenthia]]. La reputazione di fazione è strettamente legata agli incarichi e alle [[Special:MyLanguage/Job Boards|bacheche degli incarichi]], e offre molte ricompense per il tuo duro lavoro nei diversi regni, gilde e fazioni di [[Special:MyLanguage/Arenum|Arenum]]! Oltre ai regni geografici, in futuro anche le gilde useranno questo sistema.\n\nIl sistema di reputazione di fazione ti permette di aumentare la tua reputazione nei diversi regni del gioco. Al momento può farti ottenere [[Special:MyLanguage/Skill Experience|esperienza nelle abilità]], [[Special:MyLanguage/Items|oggetti]], ricompense [[Special:MyLanguage/Cosmetics|cosmetiche]] o perfino l'accesso a [[Special:MyLanguage/Shops|negozi]] speciali. In futuro potrebbe includere un accesso più ampio ai servizi, sconti nei negozi, nuovi percorsi, edifici e titoli cosmetici.",
+                "intro": "La reputazione di fazione misura quanto sei accettato da ciascuna delle principali fazioni politiche del gioco. Attualmente sono [[Special:MyLanguage/Jarvonia|Jarvonia]], [[Special:MyLanguage/Trellin|Trellin]], [[Special:MyLanguage/Erdwise|Erdwise]], [[Special:MyLanguage/Halfling Rebels|i Ribelli Halfling]] e [[Special:MyLanguage/Syrenthia|Syrenthia]]. La reputazione di fazione è strettamente legata agli incarichi e alle [[Special:MyLanguage/Job Boards|bacheche degli incarichi]], e offre molte ricompense per il tuo duro lavoro nei diversi regni, gilde e fazioni di [[Special:MyLanguage/Arenum|Arenum]]! Oltre ai regni geografici, in futuro anche le gilde useranno questo sistema.\n\nIl sistema di reputazione di fazione ti permette di aumentare la tua reputazione nei diversi regni del gioco. Al momento può farti ottenere [[Special:MyLanguage/Skill Experience|esperienza nelle abilità]], [[Special:MyLanguage/Items|oggetti]], ricompense [[Special:MyLanguage/Cosmetics|cosmetiche]] o perfino l'accesso a [[Special:MyLanguage/Shops|negozi]] speciali. Ogni livello di reputazione sblocca un nuovo [[Special:MyLanguage/Titles|titolo]] che puoi equipaggiare sul tuo personaggio. In futuro potrebbe includere un accesso più ampio ai servizi, sconti nei negozi, nuovi percorsi ed edifici.",
                 "title": "Reputazione di fazione"
             },
             "cosmetic": "Cosmetico {cosmeticName}",
@@ -621,7 +622,7 @@
                 }
             },
             "pageDesc": {
-                "mailbox": "La '''Casella di posta''' è un [[Special:MyLanguage/Services|servizio]] che permette ai giocatori di ricevere posta e riscattare gli oggetti allegati.\n\nLe caselle di posta sono disponibili nei luoghi in cui è presente una [[Special:MyLanguage/Banks|banca]]. La casella di posta può essere aperta anche dall'inventario, ma gli oggetti si possono riscattare solo trovandosi in una banca con servizio completo.\n\nLa casella di posta è stata introdotta nell'ambito dello sviluppo delle future funzionalità di scambio, ma al momento non è possibile scambiare né inviare oggetti o posta ad altri giocatori. Attualmente la casella di posta permette agli sviluppatori di inviare messaggi, ricompense e altre sorprese ai giocatori, ed è previsto che in futuro supporti altri sistemi, come la consegna degli scambi e le ricompense degli eventi.",
+                "mailbox": "La '''Casella di posta''' è un [[Special:MyLanguage/Services|servizio]] che permette ai giocatori di ricevere posta e riscattare gli oggetti allegati.\n\nLe caselle di posta sono disponibili nei luoghi in cui è presente una [[Special:MyLanguage/Banks|banca]]. La casella di posta può essere aperta anche dall'inventario, ma gli oggetti si possono riscattare solo trovandosi in una banca con servizio completo.\n\nLa casella di posta consente di ricevere gli oggetti ottenuti tramite gli [[Special:MyLanguage/Trading|scambi con altri giocatori]]. Quando uno scambio si conclude, ricevi gli oggetti dell'altro giocatore nella casella di posta. Se lo scambio viene rifiutato, gli oggetti che hai offerto ti vengono restituiti per posta.\n\nGli sviluppatori possono anche inviare annunci, ricompense degli eventi e altri regali, inclusi quelli per l'anniversario della creazione del tuo personaggio.",
                 "mysteriousMerchant": "Il '''Mercante Misterioso''' offre il servizio di scambio del bottino dei forzieri con chip specifiche per ciascun forziere, e di vendita del bottino dei forzieri in cambio delle chip. Il rapporto tra vendita e acquisto è di 1:4.",
                 "skilling": "Il servizio '''{serviceName}''' è necessario per la maggior parte delle [[Special:MyLanguage/Recipes|ricette]] di {skillLink}.",
                 "wardrobe": "Il servizio '''Guardaroba''' permette al tuo personaggio di cambiare o applicare i [[Special:MyLanguage/Cosmetics|cosmetici]] che hai ottenuto o acquistato. I guardaroba sono generalmente disponibili in ogni città."

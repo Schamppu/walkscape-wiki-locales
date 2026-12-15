@@ -54,8 +54,8 @@
         },
         "pets": {
             "experience": {
-                "changeToAdult": "Этот питомец станет '''Взрослым''', когда достигнет уровня {targetLevel}.",
-                "changeToJuvenile": "Этот питомец станет '''Детёнышем''', когда достигнет уровня {targetLevel}.",
+                "changeToAdult": "На уровне {targetLevel} откройте экран питомца, чтобы сделать его '''Взрослым'''.",
+                "changeToJuvenile": "Откройте экран яйца, чтобы из него вылупился '''Детёныш''' уровня {targetLevel}.",
                 "xpGain": "Потребуется дополнительно {additionalExperience} опыта, чтобы достичь уровня {targetLevel}. (всего потребуется {totalExperience} опыта)"
             },
             "infobox": {
