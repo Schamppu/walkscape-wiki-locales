@@ -180,7 +180,8 @@
                 "skillsIntro": "Le seguenti abilità hanno attività associate. La pagina di ogni abilità elenca le sue attività e dove possono essere svolte.",
                 "specialHeading": "Attività speciali",
                 "stepHandling": "I passi registrati mentre il gioco è in primo piano vengono applicati all'attività corrente in tempo reale. I passi registrati mentre il gioco è chiuso o in background vengono applicati quando lo riapri.",
-                "workEfficiency": "Ogni livello oltre il requisito di abilità di un'attività conferisce l'1,25% di [[Special:MyLanguage/Attributes|efficienza lavorativa]] per quell'attività, fino al 25% con 20 livelli oltre il requisito."
+                "workEfficiency": "Ogni livello oltre il requisito di abilità di un'attività conferisce l'1,25% di [[Special:MyLanguage/Attributes|efficienza lavorativa]] per quell'attività, fino al 25% con 20 livelli oltre il requisito.",
+                "mostPopularHeading": "Attività più popolari"
             },
             "infobox": {
                 "efficiency": "Massima efficienza:",
@@ -553,7 +554,8 @@
                     "shop": "Acquisti in negozio",
                     "shopPayment": "Valuta del negozio"
                 },
-                "wearNote": "<sup>‡</sup>[[Special:MyLanguage/Glossary#General|W.E.A.R]] è un valore che indica il numero medio di passaggi per un articolo alla massima efficienza lavorativa."
+                "wearNote": "<sup>‡</sup>[[Special:MyLanguage/Glossary#General|W.E.A.R]] è un valore che indica il numero medio di passaggi per un articolo alla massima efficienza lavorativa.",
+                "blueprintUnlockNote": "Questa ricetta è bloccata: per sbloccarla bisogna usare {blueprintName}."
             },
             "uses": {
                 "activityInputUses": {
@@ -687,7 +689,8 @@
                     "swamp": "La palude",
                     "urban": "Zone urbane"
                 },
-                "intro": "I luoghi di [[Special:MyLanguage/Arenum|Arenum]], raggruppati per regione e tipo di zona."
+                "intro": "I luoghi di [[Special:MyLanguage/Arenum|Arenum]], raggruppati per regione e tipo di zona.",
+                "highestPopulation": "Luoghi più popolati"
             }
         },
         "pets": {
@@ -727,7 +730,8 @@
         },
         "recipes": {
             "collection": {
-                "intro": "Le '''ricette''' trasformano i [[Special:MyLanguage/Materials|materiali]] in materiali lavorati, [[Special:MyLanguage/Consumables|consumabili]], equipaggiamento e altri oggetti. Le ricette possono richiedere l'accesso a un [[Special:MyLanguage/Services|servizio]] oltre ai materiali in ingresso. Ogni livello oltre il requisito di abilità di una ricetta conferisce +1 di [[Special:MyLanguage/Quality Outcome|Risultato creazione]] per gli [[Special:MyLanguage/Crafted Items|oggetti creati]], senza limite."
+                "intro": "Le '''ricette''' trasformano i [[Special:MyLanguage/Materials|materiali]] in materiali lavorati, [[Special:MyLanguage/Consumables|consumabili]], equipaggiamento e altri oggetti. Le ricette possono richiedere l'accesso a un [[Special:MyLanguage/Services|servizio]] oltre ai materiali in ingresso. Ogni livello oltre il requisito di abilità di una ricetta conferisce +1 di [[Special:MyLanguage/Quality Outcome|Risultato creazione]] per gli [[Special:MyLanguage/Crafted Items|oggetti creati]], senza limite.",
+                "categories": "Categorie di ricette"
             },
             "craftingFlow": {
                 "ingredient": "Ingrediente",
@@ -742,7 +746,9 @@
             },
             "infobox": {
                 "requiredLevel": "Livello richiesto:",
-                "defaultUnlock": "Sbloccata dall'inizio:"
+                "defaultUnlock": "Sbloccata dall'inizio:",
+                "category": "Categoria:",
+                "categories": "Categorie:"
             },
             "intro": {
                 "main": "{recipeName} è una [[Special:MyLanguage/Recipes | ricetta]] di {skillLink}."
@@ -1045,6 +1051,16 @@
                 "accessFaction": "Fazione di accesso",
                 "faction": "Fazione",
                 "rotation": "Rotazione"
+            },
+            "stats": {
+                "heading": "Attività della bacheca",
+                "accepted": "Accettati",
+                "completed": "Completati",
+                "handIns": "Consegne",
+                "snapshotTime": "Conteggi aggiornati al {timestamp} (UTC)",
+                "unavailable": "Le statistiche degli incarichi non sono disponibili.",
+                "stale": "Vengono mostrati i conteggi salvati il {timestamp} (UTC).",
+                "scopeNote": "Accettati e Completati contano i personaggi per ogni incarico elencato. Attività della bacheca comprende anche gli incarichi più vecchi consegnati durante questa settimana. La colonna Personaggi conta ogni personaggio una sola volta per bacheca."
             }
         },
         "keywords": {
@@ -1357,7 +1373,9 @@
             "mainSkill": "Abilità principale",
             "pets": "Animali domestici",
             "qualityRarity": "Qualità/Rarità",
-            "tools": "Strumenti"
+            "tools": "Strumenti",
+            "population": "Popolazione",
+            "populationUnavailable": "I dati sulla popolazione non sono disponibili."
         },
         "requirements": {
             "achievementPointsPercentage": "Avere <icon i=\"achievement point\"/> <numberProgress />% del totale dei punti obiettivo.",
