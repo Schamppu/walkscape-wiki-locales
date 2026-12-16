@@ -6,6 +6,37 @@
         }
     },
     "editorial": {
+        "walkpedia": {
+            "intro": "WalkPedia organizes WalkScape’s game information and guides by topic. Browse skills, items and locations, or look up a service or keyword.",
+            "journal": "WalkPedia is your character’s personal journal in WalkScape. As you explore Arenum, it keeps track of the places you’ve visited, the items you’ve found and your progress towards each entry’s goals.",
+            "directory": "On the public wiki, you can browse entries even if your character hasn’t discovered them yet. Explore {locations} to plan your next trip, look up {recipes} to see what you’ll need, or start with the {guides}. Your personal progress stays in the game."
+        },
+        "walkpediaGuides": {
+            "intro": "Open WalkPedia in WalkScape to read these guides. For more help on the wiki, start with the {tutorial}, explore {mechanics} or browse topics in {walkpedia}.",
+            "tutorial": "Tutorial",
+            "mechanics": "Core Mechanics"
+        },
+        "walkpediaCompletion": {
+            "heading": "Wiki notes on WalkPedia completion",
+            "notes": {
+                "discovery": "Finding an entry and completing it can count separately. Arriving at a location discovers its local buildings, services and activities. A discovered activity still needs to be done.",
+                "skills": "Every skill level counts towards that skill’s completion progress, including level 1. The ten-level groups organize the Unlocks list.",
+                "boards": "Each job board tracks its own hand-ins. The milestones are cumulative steps of one goal for that board.",
+                "abilities": "Use an active ability once to complete it. Passive abilities count without manual activation.",
+                "quality": "For items and recipes with quality tiers, each craft also counts for all lower tiers. One item at the highest quality completes the goal.",
+                "allegiances": "Discover every location in a realm to complete it. For a faction, unlock every reputation tier.",
+                "drops": "Forest foraging counts each distinct drop once, with no separate step for its Fine variants. Hemp has a separate Fine goal on its own item entry.",
+                "titles": "General and Faction titles count towards completion. Exclusive and hidden titles are excluded from the completion goal total."
+            }
+        },
+        "allegiances": {
+            "intro": "Allegiances include the realms of {world} and the factions you encounter on your travels. Some offer rewards as you gain {reputation} through activities or jobs from {boards}.",
+            "location": "{count} Location",
+            "locations": "{count} Locations",
+            "jobBoard": "Job Board: {boards}",
+            "jobBoards": "Job Boards: {boards}",
+            "rewards": "Faction Reputation Rewards"
+        },
         "trading": {
             "title": "Trading",
             "seoDescription": "Learn how to trade banked items with other players in WalkScape, review offers and claim deliveries or refunds from your mailbox.",
@@ -375,6 +406,7 @@
                 "none": "{characterName} doesn't feel like speaking at this moment."
             },
             "rumors": {
+                "fromCharacter": "Rumor from {characterName}",
                 "collection": {
                     "intro": "Rumors are hints and tips given by {charactersLink}."
                 },
@@ -1267,6 +1299,7 @@
             "route": "Route",
             "rumor": "Rumor",
             "rumors": "Rumors",
+            "relatedRumors": "Related Rumors",
             "secondaryDrops": "Secondary Drops",
             "service": "Service",
             "travelling": "Travelling",
