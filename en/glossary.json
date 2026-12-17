@@ -585,7 +585,7 @@
                     "coral": " It can be dropped from most [[Special:MyLanguage/{pageTitle}#itemSourcesSection|activities]] in [[Special:MyLanguage/Syrenthia|Syrenthia]].",
                     "genericActivities": " It can be found by completing various [[Special:MyLanguage/{pageTitle}#itemSourcesSection|activities]].",
                     "regional": " It can be [[Special:MyLanguage/{pageTitle}#itemSourcesSection|received as rewards]] from [[Special:MyLanguage/Job Boards|Job Boards]] and [[Special:MyLanguage/Faction Reputation|Faction Reputation]].",
-                    "skilling": " It can drop while doing {skillLink} activities, and can be obtained from some [[Special:MyLanguage/{pageTitle}#itemSourcesSection|other sources]]. These [[Chests]] are the only way to obtain some {skillLink} based [[Special:MyLanguage/Equipment|Equipment]].",
+                    "skilling": " It can drop while doing {skillLink} activities, and can be obtained from some [[Special:MyLanguage/{pageTitle}#itemSourcesSection|other sources]]. These [[Special:MyLanguage/Chests|Chests]] are the only way to obtain some {skillLink} based [[Special:MyLanguage/Equipment|Equipment]].",
                     "sunken": " It can be dropped from some [[Special:MyLanguage/{pageTitle}#itemSourcesSection|sea related activities]]."
                 },
                 "tableOdds": "'''Chance:''' {chancePerChest} per chest <small>({chancePerRoll} per roll)</small><br>'''Odds:''' {oddsPerChest} <small>({oddsPerRoll})</small>"
@@ -723,12 +723,12 @@
             },
             "variations": {
                 "base": "This item can be obtained in the following variations.",
-                "consumable": "The 'fine' consumable can be [[Special:MyLanguage/Recipes#Cooking | cooked]] by using all [[Fine Material | fine material]] ingredients or may be found from chests where it can replace a normal drop with a fixed rate of 1/100 ",
+                "consumable": "The 'fine' consumable can be [[Special:MyLanguage/Recipes#Cooking | cooked]] by using all [[Special:MyLanguage/Fine Items#materialItemsSection|fine material]] ingredients or may be found from chests where it can replace a normal drop with a fixed rate of 1/100 ",
                 "crafted": "The different qualities can be an outcome of artisan recipes, the results can be improved by using [[Special:MyLanguage/Quality Outcome | items with the quality outcome attribute]].",
                 "egg": "The 'rare' egg can replace a normal drop with a base rate of 1/10.",
                 "material": "The [[Special:MyLanguage/Fine Material | 'fine' quality material]] can replace a normal drop with a base rate of 1/100. This can be increased by using [[Special:MyLanguage/Fine Material Finding | items with the fine material finding attribute]].",
                 "none": "This item has no special variations.",
-                "processed": "The [[Special:MyLanguage/Fine Material | 'fine' quality material]] can can be [[Special:MyLanguage/Recipes | crafted from artisan recipes]] by using all [[Fine Material | fine material]] inputs."
+                "processed": "The [[Special:MyLanguage/Fine Material | 'fine' quality material]] can can be [[Special:MyLanguage/Recipes | crafted from artisan recipes]] by using all [[Special:MyLanguage/Fine Items#materialItemsSection|fine material]] inputs."
             }
         },
         "jobBoards": {

@@ -153,7 +153,7 @@
                     "coral": " Het kan als buit gevonden worden bij de meeste [[Special:MyLanguage/{pageTitle}#itemSourcesSection|activiteiten]] in [[Special:MyLanguage/Syrenthia|Syrenthië]].",
                     "genericActivities": " Het kan gevonden worden door het voltooien van verschillende [[Special:MyLanguage/{pageTitle}#itemSourcesSection|activiteiten]].",
                     "regional": " Het kan [[Special:MyLanguage/{pageTitle}#itemSourcesSection|als beloning gegeven worden]] vanuit [[Special:MyLanguage/Job Boards|{Prikborden]] en [[Special:MyLanguage/Faction Reputation|Factiereputatie]].",
-                    "skilling": " Het kan als buit gevonden worden bij {skillLink} activiteiten, kan worden verkrijgen uit enkele [[Special:MyLanguage/{pageTitle}#itemSourcesSection|andere bronnen]]. Deze [[Schatkisten]] zijn de enige manier om sommige {skillLink}-gebaseerde [[Special:MyLanguage/Equipment|Uitrusting]] te verkrijgen.",
+                    "skilling": " Het kan als buit gevonden worden bij {skillLink} activiteiten, kan worden verkrijgen uit enkele [[Special:MyLanguage/{pageTitle}#itemSourcesSection|andere bronnen]]. Deze [[Special:MyLanguage/Chests|Schatkisten]] zijn de enige manier om sommige {skillLink}-gebaseerde [[Special:MyLanguage/Equipment|Uitrusting]] te verkrijgen.",
                     "sunken": " Het kan als buit gevonden worden bij enkele [[Special:MyLanguage/{pageTitle}#itemSourcesSection|zee-gerelateerde activiteiten]]."
                 }
             },

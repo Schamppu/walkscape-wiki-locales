@@ -485,7 +485,7 @@
                     "coral": " Può essere rilasciato dalla maggior parte delle [[Special:MyLanguage/{pageTitle}#itemSourcesSection|attività]] in [[Special:MyLanguage/Syrenthia|Syrenthia]].",
                     "genericActivities": " È possibile trovarlo completando varie [[Special:MyLanguage/{pageTitle}#itemSourcesSection|attività]].",
                     "regional": " Può essere [[Special:MyLanguage/{pageTitle}#itemSourcesSection|ricevuto come ricompensa]] dalle [[Special:MyLanguage/Job Boards|bacheche di lavoro]] e dalla [[Special:MyLanguage/Faction Reputation|reputazione della fazione]].",
-                    "skilling": " Può essere ottenuto mentre si svolgono attività {skillLink} e può essere ottenuto da alcune [[Special:MyLanguage/{pageTitle}#itemSourcesSection|altre fonti]]. Questi [[Chests]] sono l'unico modo per ottenere alcuni [[Special:MyLanguage/Equipment|Equipaggiamenti]] basati su {skillLink}.",
+                    "skilling": " Può essere ottenuto mentre si svolgono attività {skillLink} e può essere ottenuto da alcune [[Special:MyLanguage/{pageTitle}#itemSourcesSection|altre fonti]]. Questi [[Special:MyLanguage/Chests|Chests]] sono l'unico modo per ottenere alcuni [[Special:MyLanguage/Equipment|Equipaggiamenti]] basati su {skillLink}.",
                     "sunken": " Può essere ottenuto da alcune [[Special:MyLanguage/{pageTitle}#itemSourcesSection|attività legate al mare]]."
                 },
                 "tableOdds": "'''Possibilità:''' {chancePerChest} per forziere <small>({chancePerRoll} per tiro)</small><br>'''Probabilità:''' {oddsPerChest} <small>({oddsPerRoll})</small>"
@@ -623,12 +623,12 @@
             },
             "variations": {
                 "base": "Questo oggetto può essere ottenuto nelle seguenti varianti.",
-                "consumable": "Il consumabile 'pregiato' può essere [[Special:MyLanguage/Recipes#Cooking | cucinato]] usando solo ingredienti di [[Fine Material | materiale pregiato]], oppure può essere trovato nei forzieri, dove può sostituire un normale rilascio con un tasso fisso di 1/100 ",
+                "consumable": "Il consumabile 'pregiato' può essere [[Special:MyLanguage/Recipes#Cooking | cucinato]] usando solo ingredienti di [[Special:MyLanguage/Fine Items#materialItemsSection|materiale pregiato]], oppure può essere trovato nei forzieri, dove può sostituire un normale rilascio con un tasso fisso di 1/100 ",
                 "crafted": "Le diverse qualità possono essere il risultato delle ricette di manifattura; i risultati possono essere migliorati usando [[Special:MyLanguage/Quality Outcome | oggetti con l'attributo Risultato creazione]].",
                 "egg": "L'uovo 'raro' può sostituire un normale rilascio con un tasso base di 1/10.",
                 "material": "Il [[Special:MyLanguage/Fine Material | materiale di qualità 'pregiata']] può sostituire un normale rilascio con un tasso base di 1/100. Questo valore può essere aumentato usando [[Special:MyLanguage/Fine Material Finding | oggetti con l'attributo Ritrovamento di materiali pregiati]].",
                 "none": "Questo oggetto non ha varianti speciali.",
-                "processed": "Il [[Special:MyLanguage/Fine Material | materiale di qualità 'pregiata']] può essere [[Special:MyLanguage/Recipes | creato con le ricette di manifattura]] usando solo ingredienti di [[Fine Material | materiale pregiato]]."
+                "processed": "Il [[Special:MyLanguage/Fine Material | materiale di qualità 'pregiata']] può essere [[Special:MyLanguage/Recipes | creato con le ricette di manifattura]] usando solo ingredienti di [[Special:MyLanguage/Fine Items#materialItemsSection|materiale pregiato]]."
             }
         },
         "locations": {
