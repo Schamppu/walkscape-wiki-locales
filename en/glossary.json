@@ -7,6 +7,7 @@
     },
     "editorial": {
         "walkpedia": {
+            "open": "Open in WalkPedia",
             "intro": "WalkPedia organizes WalkScape’s game information and guides by topic. Browse skills, items and locations, or look up a service or keyword.",
             "journal": "WalkPedia is your character’s personal journal in WalkScape. As you explore Arenum, it keeps track of the places you’ve visited, the items you’ve found and your progress towards each entry’s goals.",
             "directory": "On the public wiki, you can browse entries even if your character hasn’t discovered them yet. Explore {locations} to plan your next trip, look up {recipes} to see what you’ll need, or start with the {guides}. Your personal progress stays in the game."
