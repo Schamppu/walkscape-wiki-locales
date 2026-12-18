@@ -124,6 +124,38 @@
             "title": "Scambi",
             "seoDescription": "Scopri come scambiare con altri giocatori di WalkScape gli oggetti che hai in banca, valutare le offerte e riscattare consegne o rimborsi dalla tua casella di posta.",
             "updateNote": "Questa guida è curata dalla comunità. WalkScape Wiki Builder aggiorna il selettore della lingua, il titolo della pagina, l'immagine e i metadati."
+        },
+        "walkpedia": {
+            "open": "Apri nella WalkPedia",
+            "intro": "La WalkPedia raccoglie per argomento le informazioni e le guide di WalkScape. Sfoglia abilità, oggetti e luoghi, oppure cerca un servizio o una parola chiave.",
+            "journal": "La WalkPedia è il diario personale del tuo personaggio in WalkScape. Mentre esplori Arenum, tiene traccia dei luoghi che hai visitato, degli oggetti che hai trovato e dei tuoi progressi verso i traguardi di ogni voce.",
+            "directory": "Sulla wiki pubblica puoi sfogliare le voci anche se il tuo personaggio non le ha ancora scoperte. Esplora {locations} per pianificare il prossimo viaggio, consulta {recipes} per vedere cosa ti servirà, oppure inizia dalle {guides}. I tuoi progressi personali restano nel gioco."
+        },
+        "walkpediaGuides": {
+            "intro": "Apri la WalkPedia in WalkScape per leggere queste guide. Per altro aiuto sulla wiki, inizia dal {tutorial}, esplora le {mechanics} o sfoglia gli argomenti della {walkpedia}.",
+            "tutorial": "Tutorial",
+            "mechanics": "Meccaniche di base"
+        },
+        "walkpediaCompletion": {
+            "heading": "Note della wiki sul completamento della WalkPedia",
+            "notes": {
+                "discovery": "Trovare una voce e completarla possono contare separatamente. Arrivando in un luogo ne scopri gli edifici, i servizi e le attività. Un'attività scoperta va comunque svolta.",
+                "skills": "Ogni livello di un'abilità conta per il completamento di quell'abilità, compreso il livello 1. I gruppi di dieci livelli servono a ordinare l'elenco degli sblocchi.",
+                "boards": "Ogni bacheca degli incarichi tiene il conto delle proprie consegne. Le tappe sono passi cumulativi di un unico traguardo per quella bacheca.",
+                "abilities": "Usa una volta un'abilità attiva per completarla. Le abilità passive contano senza bisogno di attivarle a mano.",
+                "quality": "Per gli oggetti e le ricette con più qualità, ogni creazione conta anche per tutte le qualità inferiori. Un solo oggetto della qualità più alta completa il traguardo.",
+                "allegiances": "Scopri tutti i luoghi di un regno per completarlo. Per una fazione, sblocca tutti i livelli di reputazione.",
+                "drops": "La Raccolta nella foresta conta una volta ogni rilascio diverso, senza una tappa separata per le sue varianti pregiate. La canapa ha un traguardo pregiato a parte nella voce del suo oggetto.",
+                "titles": "I titoli generali e di fazione contano per il completamento. I titoli esclusivi e nascosti sono esclusi dal totale dei traguardi di completamento."
+            }
+        },
+        "allegiances": {
+            "intro": "Le fedeltà comprendono i regni di {world} e le fazioni che incontri nei tuoi viaggi. Alcune offrono ricompense man mano che guadagni {reputation} con le attività o con gli incarichi delle {boards}.",
+            "location": "{count} luogo",
+            "locations": "{count} luoghi",
+            "jobBoard": "Bacheca degli incarichi: {boards}",
+            "jobBoards": "Bacheche degli incarichi: {boards}",
+            "rewards": "Ricompense della reputazione con la fazione"
         }
     },
     "families": {
@@ -333,7 +365,8 @@
                 "collection": {
                     "intro": "Le voci sono suggerimenti e consigli forniti dai {charactersLink}."
                 },
-                "none": "{characterName} al momento non ha nessuna voce da condividere."
+                "none": "{characterName} al momento non ha nessuna voce da condividere.",
+                "fromCharacter": "Voce raccontata da {characterName}"
             },
             "variants": {
                 "mortonGhains": {
@@ -1274,7 +1307,8 @@
             "uses": "Usi",
             "visibility": "Visibilità",
             "xpRequirement": "Requisito per acquisire esperienza",
-            "xpRequirements": "Requisiti per acquisire esperienza"
+            "xpRequirements": "Requisiti per acquisire esperienza",
+            "relatedRumors": "Voci correlate"
         },
         "labels": {
             "abilities": "Abilità",
