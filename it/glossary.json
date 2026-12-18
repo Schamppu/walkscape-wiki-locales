@@ -92,7 +92,20 @@
             "title": "Set di equipaggiamento",
             "unofficialHeading": "Set di equipaggiamento non ufficiali",
             "unofficialIntro": "Queste raccolte curate dalla wiki raggruppano gli equipaggiamenti per tema, regione o progressione nella creazione.",
-            "unofficialSetType": "un set non ufficiale"
+            "unofficialSetType": "un set non ufficiale",
+            "player": {
+                "heading": "Set di equipaggiamento dei giocatori",
+                "imageAlt": "Esempio di set di equipaggiamento salvato in WalkScape",
+                "intro": "Puoi salvare le tue combinazioni di equipaggiamento e strumenti per le diverse attività. Per esempio, puoi tenere set separati per l'[[Special:MyLanguage/Mining|Estrazione]], la [[Special:MyLanguage/Fishing|Pesca]] e il [[Special:MyLanguage/Travelling (Mechanics)|Viaggio]]. Puoi combinare oggetti di tutti i set elencati sopra.",
+                "equipHeading": "Equipaggiare i set",
+                "equip": "Equipaggia un set salvato per cambiare equipaggiamento e strumenti in un colpo solo.",
+                "bank": "Se equipaggi un set in una [[Special:MyLanguage/Banks|banca]], il gioco preleva automaticamente dalla banca gli oggetti che ti servono.",
+                "missingItems": "Se un oggetto manca o non ne soddisfi i requisiti, il gioco lo salta ed equipaggia il resto del set.",
+                "queueHeading": "Coda delle azioni",
+                "queue": "Usa la [[Special:MyLanguage/Activities#actionQueueSection|coda delle azioni]] per cambiare set di equipaggiamento prima che inizi un'azione in coda. Se il tuo percorso passa per un luogo con una banca, puoi anche mettere in coda il prelievo di un set di equipaggiamento lungo la strada.",
+                "sharingHeading": "Condividere i set",
+                "sharing": "Per usare un set di equipaggiamento che qualcuno ha condiviso con te, copiane il codice negli appunti e importalo dall'elenco dei set o dall'editor. Puoi salvare il set importato senza equipaggiarlo."
+            }
         },
         "gems": {
             "attributeSourcesHeading": "Altre fonti",
@@ -106,6 +119,11 @@
         },
         "titles": {
             "secretTitleNote": "Questo è un \"titolo segreto\", nascosto finché non viene sbloccato."
+        },
+        "trading": {
+            "title": "Scambi",
+            "seoDescription": "Scopri come scambiare con altri giocatori di WalkScape gli oggetti che hai in banca, valutare le offerte e riscattare consegne o rimborsi dalla tua casella di posta.",
+            "updateNote": "Questa guida è curata dalla comunità. WalkScape Wiki Builder aggiorna il selettore della lingua, il titolo della pagina, l'immagine e i metadati."
         }
     },
     "families": {
@@ -141,7 +159,7 @@
                     "passive": "Abilità passive"
                 },
                 "seoDescription": "Abilità conferite da oggetti, attività e animali domestici di WalkScape, con effetti, requisiti, tempi di ricarica e cariche.",
-                "types": "* '''Abilità degli oggetti'''\n** {activeIcon} '''Attive''' — Attivate manualmente dal giocatore.\n** {passiveIcon} '''Passive''' — Sempre attive, aiutano nei viaggi o conferiscono bonus.\n** {consumableIcon} '''Consumabili''' — Attivate usando un oggetto consumabile.\n* '''Abilità delle attività'''\n** {activityIcon} '''Attività''' — Attività di movimento che ti teletrasportano dopo aver completato un'azione.\n** {emergencyIcon} '''Emergenza''' — Attività di emergenza che ti riportano al sicuro quando non hai gli oggetti necessari per viaggiare normalmente.\n* '''Abilità degli animali domestici'''\n** {activeIcon} '''Attive''' — Attivate manualmente dal giocatore.\n** {passiveIcon} '''Passive''' — Sempre attive, aiutano nei viaggi o conferiscono bonus.",
+                "types": "* '''Abilità degli oggetti'''\n** {activeIcon} '''Attive''' - Attivate manualmente dal giocatore.\n** {passiveIcon} '''Passive''' - Sempre attive, aiutano nei viaggi o conferiscono bonus.\n** {consumableIcon} '''Consumabili''' - Attivate usando un oggetto consumabile.\n* '''Abilità delle attività'''\n** {activityIcon} '''Attività''' - Attività di movimento che ti teletrasportano dopo aver completato un'azione.\n** {emergencyIcon} '''Emergenza''' - Attività di emergenza che ti riportano al sicuro quando non hai gli oggetti necessari per viaggiare normalmente.\n* '''Abilità degli animali domestici'''\n** {activeIcon} '''Attive''' - Attivate manualmente dal giocatore.\n** {passiveIcon} '''Passive''' - Sempre attive, aiutano nei viaggi o conferiscono bonus.",
                 "typesHeading": "Tipi di abilità"
             },
             "page": {
@@ -167,11 +185,11 @@
                 "chestEligibility": "Per le attività che coinvolgono più di un'[[Special:MyLanguage/Skills|abilità]], puoi ricevere [[Special:MyLanguage/Chests|forzieri]] solo per le abilità che hanno un requisito di livello.",
                 "craftingOutcome": "Dove applicabile, ogni livello di abilità oltre il requisito di una [[Special:MyLanguage/Recipes|ricetta]] conferisce anche +1 di [[Special:MyLanguage/Quality Outcome|Risultato creazione]] per l'oggetto creato, senza limite.",
                 "equipmentBonuses": "Solo l'abilità principale determina quali bonus dell'[[Special:MyLanguage/Equipment|equipaggiamento]] si applicano a un'attività. I bonus che si applicano all'abilità principale influenzano anche l'esperienza assegnata alle abilità secondarie.",
-                "finite": "'''Attività finite''' — Le [[Special:MyLanguage/Recipes|ricette]] e il [[Special:MyLanguage/Travelling|viaggio]] hanno in genere un numero limitato di azioni possibili. Per le ricette scegli una quantità fino al massimo consentito dai materiali disponibili, e il gioco stima i passi necessari. Il viaggio continua finché non raggiungi la destinazione.",
+                "finite": "'''Attività finite''' - Le [[Special:MyLanguage/Recipes|ricette]] e il [[Special:MyLanguage/Travelling|viaggio]] hanno in genere un numero limitato di azioni possibili. Per le ricette scegli una quantità fino al massimo consentito dai materiali disponibili, e il gioco stima i passi necessari. Il viaggio continua finché non raggiungi la destinazione.",
                 "inputHeading": "Attività con input",
                 "intro": "Ci sono molte '''attività''' da svolgere in tutto il mondo di [[Special:MyLanguage/Arenum|Arenum]].",
-                "movement": "'''[[Special:MyLanguage/Movement Activities|Attività di spostamento]]''' — Ti spostano in un altro luogo dopo un'azione completata. Comprendono attività normali come {ventureActivityLink} e opzioni di fuga anti-blocco come {emergencyActivityLink}, per i luoghi da cui non potresti andartene con il tuo equipaggiamento attuale.",
-                "nearInfinite": "'''Attività ripetibili''' — Molte attività di raccolta risorse completano un'azione dopo un certo numero di passi e continuano finché non scegli qualcos'altro. Per esempio, {activityLink} continua a produrre tronchi di pino finché può proseguire. Le attività restano pienamente efficienti fino al raggiungimento del limite morbido dell'inventario e possono, se vuoi, interrompersi quando sei [[Special:MyLanguage/Overencumbered|sovraccarico]].",
+                "movement": "'''[[Special:MyLanguage/Movement Activities|Attività di spostamento]]''' - Ti spostano in un altro luogo dopo un'azione completata. Comprendono attività normali come {ventureActivityLink} e opzioni di fuga anti-blocco come {emergencyActivityLink}, per i luoghi da cui non potresti andartene con il tuo equipaggiamento attuale.",
+                "nearInfinite": "'''Attività ripetibili''' - Molte attività di raccolta risorse completano un'azione dopo un certo numero di passi e continuano finché non scegli qualcos'altro. Per esempio, {activityLink} continua a produrre tronchi di pino finché può proseguire. Le attività restano pienamente efficienti fino al raggiungimento del limite morbido dell'inventario e possono, se vuoi, interrompersi quando sei [[Special:MyLanguage/Overencumbered|sovraccarico]].",
                 "noSecondaryActivities": "Nessuna attività conferisce esperienza bonus {skillName}.",
                 "seoDescription": "Le attività sono le azioni che un personaggio può svolgere mentre cammina in WalkScape.",
                 "skillGroupArtisan": "Manifattura",
@@ -181,7 +199,10 @@
                 "specialHeading": "Attività speciali",
                 "stepHandling": "I passi registrati mentre il gioco è in primo piano vengono applicati all'attività corrente in tempo reale. I passi registrati mentre il gioco è chiuso o in background vengono applicati quando lo riapri.",
                 "workEfficiency": "Ogni livello oltre il requisito di abilità di un'attività conferisce l'1,25% di [[Special:MyLanguage/Attributes|efficienza lavorativa]] per quell'attività, fino al 25% con 20 livelli oltre il requisito.",
-                "mostPopularHeading": "Attività più popolari"
+                "mostPopularHeading": "Attività più popolari",
+                "queueHeading": "Coda delle azioni",
+                "queueImageAlt": "Esempio di azioni in coda in WalkScape",
+                "queueIntro": "Nella '''coda delle azioni''' puoi mettere fino a 5 azioni, compresi i viaggi. Per esempio, puoi mettere in coda un viaggio verso un altro luogo e iniziare a raccogliere risorse appena arrivi. Puoi anche mettere in coda una creazione, o scegliere cosa succede quando l'inventario si riempie, quando finisci un certo numero di azioni o quando finisci di creare."
             },
             "infobox": {
                 "efficiency": "Massima efficienza:",
@@ -450,7 +471,8 @@
                 "upgradedEquipment": {
                     "intro": "Tutti gli equipaggiamenti e gli strumenti che si possono [[Special:MyLanguage/Recipes|creare]] a partire da altri equipaggiamenti e strumenti.",
                     "title": "Equipaggiamento migliorato"
-                }
+                },
+                "consumablesReactivation": "Quando cambi attività o ricetta, i consumabili si disattivano automaticamente. Se riprendi la stessa attività o ricetta, si riattivano automaticamente, a meno che tu non li abbia cambiati o tolti."
             },
             "containers": {
                 "findingAttribute": {
@@ -690,7 +712,19 @@
                     "urban": "Zone urbane"
                 },
                 "intro": "I luoghi di [[Special:MyLanguage/Arenum|Arenum]], raggruppati per regione e tipo di zona.",
-                "highestPopulation": "Luoghi più popolati"
+                "highestPopulation": "Luoghi più popolati",
+                "map": {
+                    "heading": "Scoprire i luoghi",
+                    "imageAlt": "La mappa mostra la Montagna Assiderata come visitata, le Pianure di Norsack come oggetto di voci e un ghiacciaio inesplorato con l'etichetta Ignoto.",
+                    "appearance": "Mappa del mondo",
+                    "visited": "Visitato",
+                    "visitedDescription": "Dopo che hai visitato un luogo, la mappa ne mostra il nome e l'icona normale, senza simboli di scoperta.",
+                    "rumoured": "Voci",
+                    "rumouredDescription": "Se senti una voce su un luogo che non hai ancora visitato, la mappa ne rivela il nome e mostra il simbolo delle voci sopra la sua icona.",
+                    "unexplored": "Inesplorato",
+                    "unexploredDescription": "Un luogo non visitato accanto a un luogo scoperto compare come “Ignoto”, con un punto interrogativo sopra l'icona, a meno che tu non abbia sentito una voce su di esso.",
+                    "hidden": "Gli altri luoghi non visitati restano nascosti finché non scopri un luogo vicino o senti una voce su di essi."
+                }
             }
         },
         "pets": {
@@ -722,8 +756,8 @@
                 "noXpReq": "Questo animale domestico non ha requisiti particolari per acquisire esperienza."
             },
             "collection": {
-                "experience": "Gli animali domestici guadagnano esperienza per schiudersi o salire di livello quando sono selezionati come animale o uovo attivo e si completa un'azione di un'attività che soddisfa i loro requisiti. Le uova non hanno requisiti. Gli animali domestici guadagnano 1 punto esperienza per ogni passo speso nell'attività, compresi i passi usati dalla banca dei passi. Per esempio, completare un'azione che richiede 50 passi dà 50 punti esperienza all'animale. Doppia azione, ricompense doppie e attributi dell'esperienza non influiscono sull'esperienza guadagnata dagli animali domestici.",
-                "intro": "Gli animali domestici sono compagni che puoi chiamare perché ti accompagnino e ti aiutino nei tuoi viaggi ad Arenum. Si schiudono dalle [[Special:MyLanguage/Pet Eggs|uova di animali domestici]], che si trovano svolgendo alcune attività o si comprano nei negozi.",
+                "experience": "Gli animali domestici guadagnano esperienza per schiudersi o salire di livello quando sono selezionati come animale o uovo attivo e si completa un'azione di un'attività che soddisfa i loro requisiti. Le uova non hanno requisiti. Gli animali domestici guadagnano 1 punto esperienza per ogni passo speso nell'attività, compresi i passi usati dalla banca dei passi. Per esempio, completare un'azione che richiede 50 passi dà 50 punti esperienza all'animale. Doppia azione, ricompense doppie e attributi dell'esperienza non influiscono sull'esperienza guadagnata dagli animali domestici.\n\nQuando il tuo uovo ha abbastanza esperienza, aprine la schermata per farlo schiudere. Durante la fase giovanile gli animali domestici salgono di livello automaticamente. Il livello a cui un animale domestico può diventare adulto varia da animale ad animale. Quando il tuo animale domestico è pronto, aprine la schermata per farlo crescere.",
+                "intro": "Gli animali domestici sono compagni che puoi chiamare perché ti accompagnino e ti aiutino nei tuoi viaggi ad Arenum. Si schiudono dalle [[Special:MyLanguage/Pet Eggs|uova di animali domestici]], che si trovano svolgendo alcune attività o si comprano nei negozi. Puoi incubare un solo uovo e avere un solo animale domestico evocato alla volta.",
                 "petEggName": "Nome dell'uovo di animale domestico",
                 "xpRequirement": "Esperienza richiesta"
             }
@@ -765,7 +799,7 @@
             "achievementIntro": "I '''punti obiettivo''' si ottengono riscattando gli {achievementsLink} completati e trovando {collectiblesLink}. Per ricevere i punti non basta completare un obiettivo. Devi anche riscattarlo. Gli obiettivi di difficoltà diverse assegnano quantità diverse di punti obiettivo, e ogni collezionabile assegna un punto obiettivo.",
             "achievementTitle": "Punti obiettivo",
             "checkpointHeading": "Sblocco dei checkpoint",
-            "checkpointLabel": "'''Sblocco dei checkpoint''' — Queste ricompense diventano disponibili a soglie fisse di punti obiettivo e restano sbloccate.",
+            "checkpointLabel": "'''Sblocco dei checkpoint''' - Queste ricompense diventano disponibili a soglie fisse di punti obiettivo e restano sbloccate.",
             "collection": {
                 "intro": "La reputazione di fazione misura quanto sei accettato da ciascuna delle principali fazioni politiche del gioco. Attualmente sono [[Special:MyLanguage/Jarvonia|Jarvonia]], [[Special:MyLanguage/Trellin|Trellin]], [[Special:MyLanguage/Erdwise|Erdwise]], [[Special:MyLanguage/Halfling Rebels|i Ribelli Halfling]] e [[Special:MyLanguage/Syrenthia|Syrenthia]]. La reputazione di fazione è strettamente legata agli incarichi e alle [[Special:MyLanguage/Job Boards|bacheche degli incarichi]], e offre molte ricompense per il tuo duro lavoro nei diversi regni, gilde e fazioni di [[Special:MyLanguage/Arenum|Arenum]]! Oltre ai regni geografici, in futuro anche le gilde useranno questo sistema.\n\nIl sistema di reputazione di fazione ti permette di aumentare la tua reputazione nei diversi regni del gioco. Al momento può farti ottenere [[Special:MyLanguage/Skill Experience|esperienza nelle abilità]], [[Special:MyLanguage/Items|oggetti]], ricompense [[Special:MyLanguage/Cosmetics|cosmetiche]] o perfino l'accesso a [[Special:MyLanguage/Shops|negozi]] speciali. Ogni livello di reputazione sblocca un nuovo [[Special:MyLanguage/Titles|titolo]] che puoi equipaggiare sul tuo personaggio. In futuro potrebbe includere un accesso più ampio ai servizi, sconti nei negozi, nuovi percorsi ed edifici.",
                 "title": "Reputazione di fazione"
@@ -778,7 +812,7 @@
             "rewardsIntro": "Ci sono due tipi di ricompense ottenibili con i punti obiettivo:",
             "special": "Speciale",
             "totalProgressHeading": "Progressi totali sbloccati",
-            "totalProgressLabel": "'''Progressi totali sbloccati''' — Ottieni queste ricompense in base ai tuoi progressi totali negli obiettivi, e puoi perderne l'accesso se diventano disponibili altri punti obiettivo.",
+            "totalProgressLabel": "'''Progressi totali sbloccati''' - Ottieni queste ricompense in base ai tuoi progressi totali negli obiettivi, e puoi perderne l'accesso se diventano disponibili altri punti obiettivo.",
             "tracksHeading": "Percorsi delle ricompense di fazione"
         },
         "routes": {
@@ -848,11 +882,11 @@
                 "optionsHeading": "Opzioni dei cosmetici"
             },
             "collection": {
-                "advancedTier": "{serviceTierIcon} '''Servizio avanzato''' — Usato per le ricette con un requisito di livello di abilità pari o superiore a 50.",
-                "basicTier": "{serviceTierIcon} '''Servizio di base''' — Usato per le ricette con un requisito di livello di abilità inferiore a 50.",
+                "advancedTier": "{serviceTierIcon} '''Servizio avanzato''' - Usato per le ricette con un requisito di livello di abilità pari o superiore a 50.",
+                "basicTier": "{serviceTierIcon} '''Servizio di base''' - Usato per le ricette con un requisito di livello di abilità inferiore a 50.",
                 "intro": "I '''servizi''' danno accesso alle azioni delle abilità di manifattura e ad altre funzioni utili, come cambiare l'aspetto del personaggio e ricevere posta.",
                 "levelsHeading": "Livelli",
-                "levelsIntro": "Esistono due livelli di servizi di manifattura.",
+                "levelsIntro": "Esistono due livelli di servizi di manifattura. Sulla mappa del mondo, il colore del bordo dell'icona di ogni servizio ne indica il livello.",
                 "skillHeading": "Servizi di {skillLink}"
             },
             "disambiguation": {
@@ -982,14 +1016,28 @@
             "itemsLink": "Oggetti con questo attributo",
             "mechanicsLink": "Pagina delle meccaniche",
             "seoDescription": "Gli attributi di WalkScape influenzano ricompense delle azioni, efficienza lavorativa, passi richiesti e altro. Sfoglia attributi e oggetti per abilità usata.",
-            "skillsHeading": "Oggetti per abilità usata"
+            "skillsHeading": "Oggetti per abilità usata",
+            "sources": {
+                "heading": "Fonti degli attributi",
+                "gear": "L'equipaggiamento conferisce i suoi attributi mentre lo indossi.",
+                "tools": "Gli strumenti conferiscono i loro attributi mentre sono equipaggiati negli slot degli strumenti.",
+                "collectibles": "I collezionabili conferiscono attributi permanenti appena li ottieni.",
+                "services": "I servizi del luogo in cui ti trovi possono conferire attributi alle attività che li usano.",
+                "pets": "L'animale domestico evocato conferisce i suoi attributi finché è con te.",
+                "fineInputs": "Usare materiali pregiati può conferire bonus aggiuntivi nelle attività idonee.",
+                "materials": "I materiali che selezioni per un'attività possono avere attributi propri.",
+                "consumables": "I consumabili conferiscono i loro attributi mentre li usi.",
+                "skillLevel": "Superare il requisito di livello di abilità di un'attività può aumentare la tua efficienza lavorativa.",
+                "abilities": "Usare un'abilità può conferire attributi temporanei.",
+                "effects": "Un effetto attivo conferisce i suoi attributi finché non termina."
+            }
         },
         "jobBoards": {
             "title": "Bacheche degli incarichi",
             "intro": "'''{boardName}''' è una {jobBoardLink} a {location}, in {region}. Le tabelle qui sotto descrivono la gamma di richieste e ricompense che questa bacheca può offrire.",
             "jobBoardLinkText": "bacheca degli incarichi",
-            "collectionIntro": "Le bacheche degli incarichi offrono ogni settimana una serie di incarichi uguale per tutti. L'accesso a un incarico dipende dal tuo livello di reputazione con la fazione richiesta. La pagina di ogni bacheca elenca le possibili richieste e ricompense; le bacheche con più fazioni indicano la fazione di accesso di ogni richiesta.",
-            "mechanicsNote": "Gli incarichi cambiano il lunedì alle 00:00 UTC. Puoi avere {jobSlots} incarichi contemporaneamente. Gli incarichi accettati si possono consegnare per altre {handInWeeks} settimane dopo la fine della loro rotazione. Per consegnare serve l'intera quantità nel luogo della bacheca; gli oggetti in banca contano solo se in quel luogo c'è una banca.",
+            "collectionIntro": "Le bacheche degli incarichi offrono ogni settimana gli stessi incarichi a tutti i giocatori. La pagina di ogni bacheca elenca gli oggetti che può richiedere, le ricompense che offre e la reputazione con la fazione necessaria per ogni incarico.",
+            "mechanicsNote": "Nuovi incarichi compaiono ogni lunedì alle 00:00 UTC. Puoi avere fino a '''{jobSlots} incarichi attivi''' in tutte le bacheche. Quando cambiano gli incarichi settimanali, hai '''altre {handInWeeks} settimane''' per consegnare quelli accettati la settimana precedente.",
             "seoDescription": "Richieste possibili, quantità stimate, requisiti di reputazione di fazione e ricompense di {boardName}.",
             "accessNote": "I requisiti qui sotto usano il tuo livello di reputazione con {faction}. Gli incarichi settimanali sono uguali per tutti i giocatori, e i livelli di fazione più alti sbloccano altre fasce. Ogni fascia paga le ricompense garantite indicate su ogni incarico generato.",
             "accessNoteMultipleFactions": "Questa bacheca offre incarichi per {factions}. Incarichi diversi richiedono livelli di reputazione con fazioni diverse. La colonna Fazione di accesso segue il tema di fazione assegnato a ciascuna richiesta. Le ricompense attuali possono includere la reputazione di entrambe le fazioni; per verificare il livello richiesto, usa la fazione di accesso della richiesta.",
@@ -1005,9 +1053,9 @@
             "archiveSeoDescription": "Archivi settimanali delle bacheche degli incarichi di WalkScape, con oggetti richiesti, alternative di qualità superiore, ricompense e requisiti di reputazione di fazione.",
             "archiveUpdateNotice": "Questo archivio registra le offerte di incarichi settimanali salvate. L'intervallo di date di ogni settimana identifica la rotazione a cui appartengono i suoi incarichi.",
             "weekTitle": "Settimana {weekNumber}",
-            "weekPageTitle": "Archivio degli incarichi delle bacheche — Settimana {weekNumber}",
+            "weekPageTitle": "Archivio degli incarichi delle bacheche - Settimana {weekNumber}",
             "rotationDates": "Dal {startsAt} al {endsAt} (UTC)",
-            "weekPeriod": "'''{weekLink}''' — {dateRange}",
+            "weekPeriod": "'''{weekLink}''' - {dateRange}",
             "handInDeadline": "Scadenza per consegnare gli incarichi accettati: {deadline}.",
             "reputationLevelHeading": "Livello di reputazione {level}",
             "noWeeklyJobs": "Non ci sono incarichi per questa bacheca in questa rotazione.",
@@ -1030,7 +1078,8 @@
                 "current": "Incarichi della settimana",
                 "archiveWeeks": "Settimane salvate",
                 "weeklyJobs": "Incarichi",
-                "boards": "Bacheche degli incarichi"
+                "boards": "Bacheche degli incarichi",
+                "howJobsWork": "Come funzionano gli incarichi"
             },
             "labels": {
                 "factionLevel": "Livello di reputazione<br>di fazione richiesto",
@@ -1061,6 +1110,13 @@
                 "unavailable": "Le statistiche degli incarichi non sono disponibili.",
                 "stale": "Vengono mostrati i conteggi salvati il {timestamp} (UTC).",
                 "scopeNote": "Accettati e Completati contano i personaggi per ogni incarico elencato. Attività della bacheca comprende anche gli incarichi più vecchi consegnati durante questa settimana. La colonna Personaggi conta ogni personaggio una sola volta per bacheca."
+            },
+            "help": {
+                "accept": "'''Accetta un incarico.''' Dopo aver visitato una bacheca, puoi accettarne gli incarichi da qualsiasi luogo. Una [[Special:MyLanguage/Faction Reputation|reputazione con la fazione]] più alta sblocca incarichi più difficili con ricompense migliori. Se una bacheca serve più fazioni, controlla quale fazione richiede ogni incarico.",
+                "gather": "'''Raccogli gli oggetti.''' Tocca l'incarico per vedere le ricompense e le qualità accettate. Tieni gli oggetti nell'[[Special:MyLanguage/Inventory|inventario]] o lasciali in [[Special:MyLanguage/Banks|banca]], se nel luogo della bacheca ce n'è una.",
+                "handIn": "'''Torna alla bacheca.''' Consegna l'intera quantità nel luogo della bacheca per riscattare le ricompense.",
+                "fine": "'''[[Special:MyLanguage/Fine Items|Oggetti pregiati]]''' - Gli oggetti pregiati contano solo per gli incarichi che li richiedono espressamente.",
+                "protection": "'''[[Special:MyLanguage/Inventory#Favourited and Locked Items|Oggetti protetti]]''' - Gli oggetti bloccati non possono essere prelevati né consegnati per un incarico. Prima di consegnare oggetti preferiti, il gioco chiede conferma."
             }
         },
         "keywords": {
@@ -1375,7 +1431,8 @@
             "qualityRarity": "Qualità/Rarità",
             "tools": "Strumenti",
             "population": "Popolazione",
-            "populationUnavailable": "I dati sulla popolazione non sono disponibili."
+            "populationUnavailable": "I dati sulla popolazione non sono disponibili.",
+            "allLocations": "Tutti i luoghi"
         },
         "requirements": {
             "achievementPointsPercentage": "Avere <icon i=\"achievement point\"/> <numberProgress />% del totale dei punti obiettivo.",
